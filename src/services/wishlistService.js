@@ -7,10 +7,8 @@ const authHeaders = () => ({
     Authorization: `Bearer ${getToken()}`
 });
 
-
 // Get Wishlist
 export const getWishlist = async () => {
-
     const response = await fetch(API_URL, {
         headers: authHeaders()
     });
@@ -24,10 +22,8 @@ export const getWishlist = async () => {
     return data.wishlist;
 };
 
-
 // Add Wishlist
 export const addWishlistItem = async (productId) => {
-
     const response = await fetch(`${API_URL}/add`, {
         method: "POST",
         headers: authHeaders(),
@@ -43,10 +39,8 @@ export const addWishlistItem = async (productId) => {
     return data;
 };
 
-
 // Remove Wishlist
 export const removeWishlistItem = async (productId) => {
-
     const response = await fetch(`${API_URL}/remove/${productId}`, {
         method: "DELETE",
         headers: authHeaders()
