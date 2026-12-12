@@ -1,0 +1,268 @@
+.about-page {
+  background: #f4fff8;
+  color: #1c2821;
+  overflow: hidden;
+}
+
+
+/* HERO SECTION */
+
+.about-hero {
+  height: 430px;
+  background-image:
+    linear-gradient(rgba(10, 30, 18, 0.45), rgba(10, 30, 18, 0.45)),
+    url("public/images/6fd7ef22d2941cf6228b6fd555f944ec.jpg");
+
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  color: white;
+}
+
+.about-hero-content p {
+  font-size: 13px;
+  letter-spacing: 4px;
+}
+
+.about-hero-content h1 {
+  font-size: 52px;
+  margin: 18px 0;
+  font-weight: 600;
+}
+
+.about-hero-content span {
+  font-size: 16px;
+  letter-spacing: 1px;
+}
+
+
+/* OUR STORY */
+
+.about-story {
+  display: flex;
+  align-items: center;
+  gap: 65px;
+  padding: 100px 9%;
+}
+
+.about-story-image {
+  width: 50%;
+  overflow: hidden;
+  border-radius: 10px;
+  box-shadow: 0 12px 30px rgba(21, 73, 45, 0.15);
+}
+
+.about-story-image img {
+  width: 100%;
+  height: 450px;
+  object-fit: cover;
+  display: block;
+  transition: 0.5s;
+}
+
+.about-story-image:hover img {
+  transform: scale(1.05);
+}
+
+.about-story-content {
+  width: 50%;
+}
+
+.about-story-content > p,
+.about-mission > p,
+.about-section-heading p {
+  color: #587461;
+  font-size: 13px;
+  letter-spacing: 3px;
+  font-weight: 600;
+}
+
+.about-story-content h2 {
+  font-size: 38px;
+  line-height: 1.3;
+  margin: 18px 0 22px;
+}
+
+.about-story-content span {
+  display: block;
+  color: #587461;
+  font-size: 15px;
+  line-height: 1.9;
+  margin-bottom: 18px;
+}
+
+
+/* OUR MISSION */
+
+.about-mission {
+  background: #e8f5ed;
+  text-align: center;
+  padding: 85px 20%;
+}
+
+.about-mission h2 {
+  font-size: 38px;
+  margin: 18px 0;
+}
+
+.about-mission span {
+  color: #587461;
+  font-size: 16px;
+  line-height: 1.9;
+}
+
+
+/* WHY CHOOSE US */
+
+.about-choose {
+  padding: 95px 9%;
+}
+
+.about-section-heading {
+  text-align: center;
+  margin-bottom: 50px;
+}
+
+.about-section-heading h2 {
+  font-size: 38px;
+  margin-top: 15px;
+}
+
+.about-choose-list {
+  display: flex;
+  gap: 28px;
+}
+
+.about-choose-card {
+  flex: 1;
+  background: white;
+  padding: 40px 30px;
+  border: 1px solid #e5eee7;
+  border-radius: 10px;
+  box-shadow: 0 5px 18px rgba(21, 73, 45, 0.07);
+  transition: 0.3s;
+}
+
+.about-choose-card:hover {
+  transform: translateY(-10px) scale(1.02);
+  box-shadow: 0 15px 30px rgba(21, 73, 45, 0.15);
+}
+
+.about-choose-card h3 {
+  color: #587461;
+  font-size: 30px;
+}
+
+.about-choose-card h4 {
+  font-size: 20px;
+  margin: 18px 0 12px;
+}
+
+.about-choose-card p {
+  color: #587461;
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+
+/* EXPLORE COLLECTION */
+
+.about-cta {
+  background: #15492d;
+  color: white;
+  text-align: center;
+  padding: 75px 20px;
+}
+
+.about-cta h2 {
+  font-size: 38px;
+  margin-bottom: 15px;
+}
+
+.about-cta p {
+  color: #d5e7da;
+  font-size: 15px;
+}
+
+.about-cta button {
+  background: white;
+  color: #15492d;
+  border: 1px solid white;
+  padding: 14px 32px;
+  margin-top: 28px;
+  font-size: 14px;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.about-cta button:hover {
+  background: transparent;
+  color: white;
+  transform: scale(1.05);
+}
+
+
+/* RESPONSIVE */
+
+@media (max-width: 768px) {
+
+  .about-hero {
+    height: 320px;
+  }
+
+  .about-hero-content h1 {
+    font-size: 34px;
+  }
+
+  .about-hero-content span {
+    font-size: 14px;
+  }
+
+  .about-story {
+    flex-direction: column;
+    padding: 55px 6%;
+    gap: 35px;
+  }
+
+  .about-story-image,
+  .about-story-content {
+    width: 100%;
+  }
+
+  .about-story-image img {
+    height: 320px;
+  }
+
+  .about-story-content h2 {
+    font-size: 30px;
+  }
+
+  .about-mission {
+    padding: 60px 7%;
+  }
+
+  .about-mission h2 {
+    font-size: 30px;
+  }
+
+  .about-choose {
+    padding: 60px 6%;
+  }
+
+  .about-section-heading h2 {
+    font-size: 30px;
+  }
+
+  .about-choose-list {
+    flex-direction: column;
+  }
+
+  .about-cta h2 {
+    font-size: 28px;
+  }
+
+}

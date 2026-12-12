@@ -1,0 +1,345 @@
+.account-page {
+  background: #f4fff8;
+  min-height: 85vh;
+  padding: 60px 8%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+
+/* MAIN CONTAINER */
+
+.account-container {
+  width: 100%;
+  max-width: 1100px;
+  display: flex;
+  background: white;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 10px 35px rgba(21, 73, 45, 0.12);
+}
+
+
+/* LEFT IMAGE */
+
+.account-image {
+  width: 45%;
+  min-height: 620px;
+  background-image:
+    linear-gradient(rgba(10, 35, 20, 0.45), rgba(10, 35, 20, 0.45)),
+    url("https://images.unsplash.com/photo-1483985988355-763728e1935b?w=1000");
+
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  align-items: flex-end;
+  padding: 45px;
+  color: white;
+}
+
+.account-image-content p {
+  font-size: 13px;
+  letter-spacing: 3px;
+}
+
+.account-image-content h1 {
+  font-size: 38px;
+  margin: 15px 0;
+}
+
+.account-image-content span {
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+
+/* RIGHT FORM */
+
+.account-form-section {
+  width: 55%;
+  padding: 55px 65px;
+}
+
+.account-form-heading {
+  margin-bottom: 30px;
+}
+
+.account-form-heading p {
+  color: #587461;
+  font-size: 12px;
+  letter-spacing: 2px;
+  font-weight: 600;
+}
+
+.account-form-heading h2 {
+  font-size: 32px;
+  color: #15492d;
+  margin: 12px 0;
+}
+
+.account-form-heading span {
+  color: #587461;
+  font-size: 14px;
+}
+
+
+/* LOGIN REGISTER TABS */
+
+.account-tabs {
+  display: flex;
+  border-bottom: 1px solid #e0ebe3;
+  margin-bottom: 30px;
+}
+
+.account-tabs button {
+  width: 50%;
+  padding: 13px;
+  border: none;
+  background: transparent;
+  color: #587461;
+  font-size: 15px;
+  cursor: pointer;
+  border-bottom: 2px solid transparent;
+  transition: 0.3s;
+}
+
+.account-tabs button.active {
+  color: #15492d;
+  border-bottom: 2px solid #15492d;
+  font-weight: 600;
+}
+
+
+/* INPUT FIELDS */
+
+.account-input-group {
+  margin-bottom: 22px;
+}
+
+.account-input-group label {
+  display: block;
+  font-size: 14px;
+  color: #1c2821;
+  margin-bottom: 9px;
+  font-weight: 500;
+}
+
+.account-input-group input {
+  width: 100%;
+  padding: 14px;
+  border: 1px solid #dce8df;
+  border-radius: 5px;
+  outline: none;
+  font-size: 14px;
+  background: #fbfefc;
+  box-sizing: border-box;
+  transition: 0.3s;
+}
+
+.account-input-group input:focus {
+  border-color: #15492d;
+  box-shadow: 0 0 0 3px rgba(21, 73, 45, 0.08);
+}
+
+
+/* PASSWORD */
+
+.account-password {
+  display: flex;
+  align-items: center;
+  border: 1px solid #dce8df;
+  border-radius: 5px;
+  background: #fbfefc;
+}
+
+.account-password input {
+  border: none;
+  background: transparent;
+}
+
+.account-password input:focus {
+  box-shadow: none;
+}
+
+.account-password button {
+  border: none;
+  background: transparent;
+  color: #15492d;
+  padding: 10px;
+  cursor: pointer;
+  font-size: 13px;
+}
+
+
+/* FORGOT PASSWORD */
+
+.account-forgot {
+  text-align: right;
+  margin: 10px 0 22px;
+}
+
+.account-forgot button {
+  border: none;
+  background: transparent;
+  color: #587461;
+  cursor: pointer;
+  font-size: 13px;
+}
+
+.account-forgot button:hover {
+  color: #15492d;
+}
+
+
+/* SUBMIT BUTTON */
+
+.account-submit {
+  width: 100%;
+  padding: 15px;
+  background: #15492d;
+  color: white;
+  border: 1px solid #15492d;
+  border-radius: 5px;
+  font-size: 15px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.account-submit:hover {
+  background-color: rgb(3, 100, 52);
+}
+
+
+/* MESSAGE */
+
+.account-message {
+  color: #ca1616;
+  font-size: 13px;
+  text-align:start;
+  margin-top: 15px;
+}
+
+
+/* BOTTOM TEXT */
+
+.account-bottom {
+  text-align: center;
+  margin-top: 28px;
+  font-size: 14px;
+  color: #df1d1d;
+}
+
+.account-bottom button {
+  border: none;
+  background: transparent;
+  color: #15492d;
+  font-weight: 600;
+  cursor: pointer;
+  margin-left: 5px;
+}
+
+.account-bottom button:hover {
+  text-decoration: underline;
+}
+
+
+/* FORGOT PASSWORD SECTION */
+
+.forgot-password-section {
+  width: 100%;
+  margin-top: 25px;
+  padding: 20px;
+  background: #f4fff8;
+  border: 1px solid #dce8df;
+  border-radius: 8px;
+  box-sizing: border-box;
+}
+
+.forgot-password-section h3 {
+  color: #15492d;
+  font-size: 22px;
+  margin: 0 0 10px;
+}
+
+.forgot-password-section p {
+  color: #587461;
+  font-size: 14px;
+  line-height: 1.6;
+  margin-bottom: 15px;
+}
+
+.forgot-password-section .account-input-group {
+  margin-bottom: 18px;
+}
+
+.forgot-password-section .account-submit {
+  margin-top: 5px;
+  background-color: rgb(3, 41, 8);
+}
+
+.forgot-back {
+  display: block;
+  background: transparent;
+  border: none;
+  color: #15492d;
+  font-weight: 600;
+  cursor: pointer;
+  margin: 15px auto 0;
+}
+
+.forgot-back:hover {
+  text-decoration: underline;
+}
+
+
+/* RESPONSIVE */
+
+@media (max-width: 900px) {
+
+  .account-page {
+    padding: 40px 5%;
+  }
+
+  .account-image {
+    padding: 25px;
+  }
+
+  .account-form-section {
+    padding: 40px 30px;
+  }
+
+}
+
+@media (max-width: 650px) {
+
+  .account-page {
+    padding: 30px 5%;
+  }
+
+  .account-container {
+    flex-direction: column;
+  }
+
+  .account-image {
+    width: 100%;
+    min-height: 250px;
+    box-sizing: border-box;
+    padding: 25px;
+  }
+
+  .account-image-content h1 {
+    font-size: 28px;
+  }
+
+  .account-form-section {
+    width: 100%;
+    padding: 35px 22px;
+    box-sizing: border-box;
+  }
+
+  .account-form-heading h2 {
+    font-size: 27px;
+  }
+
+}

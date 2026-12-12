@@ -1,0 +1,4979 @@
+[
+  {
+    "id": 1,
+    "name": "Men's Handloom Cotton Kurta Shirt",
+    "slug": "mens-handloom-cotton-kurta-shirt",
+    "category": "men",
+    "subcategory": "shirts",
+    "type": "clothing",
+    "price": 899,
+    "originalPrice": 1299,
+    "currency": "INR",
+    "image": "https://images.unsplash.com/photo-1598033129183-c4f50c736f10?auto=format&fit=crop&w=700&q=80",
+    "badge": "",
+    "rating": 4.7,
+    "reviews": 55,
+    "isNew": false,
+    "isBestSeller": true,
+    "colors": [
+      "Indigo",
+      "Maroon",
+      "Cream"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "inStock": true
+  },
+  {
+    "id": 2,
+    "name": "Women's Banarasi Silk Blend Saree",
+    "slug": "womens-banarasi-silk-blend-saree",
+    "category": "women",
+    "subcategory": "sarees",
+    "type": "clothing",
+    "price": 2499,
+    "originalPrice": 3499,
+    "currency": "INR",
+    "image": "https://images.unsplash.com/photo-1618354691373-d851c5c3a990?auto=format&fit=crop&w=700&q=80",
+    "badge": "New Arrival",
+    "rating": 4.4,
+    "reviews": 92,
+    "isNew": true,
+    "isBestSeller": false,
+    "colors": [
+      "Black",
+      "Beige",
+      "Olive"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "inStock": true
+  },
+  {
+    "id": 3,
+    "name": "Men's Jaipur Printed Cotton Kurta",
+    "slug": "mens-jaipur-printed-cotton-kurta",
+    "category": "men",
+    "subcategory": "kurtas",
+    "type": "clothing",
+    "price": 1199,
+    "originalPrice": 1699,
+    "currency": "INR",
+    "image": "https://images.unsplash.com/photo-1529139574466-a303027c1d8b?auto=format&fit=crop&w=700&q=80",
+    "badge": "",
+    "rating": 4.1,
+    "reviews": 129,
+    "isNew": false,
+    "isBestSeller": false,
+    "colors": [
+      "Rust",
+      "White",
+      "Green"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "inStock": true
+  },
+  {
+    "id": 4,
+    "name": "Women's Chikankari Straight Kurta",
+    "slug": "womens-chikankari-straight-kurta",
+    "category": "women",
+    "subcategory": "kurtas",
+    "type": "clothing",
+    "price": 999,
+    "originalPrice": 1499,
+    "currency": "INR",
+    "image": "https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=700&q=80",
+    "badge": "",
+    "rating": 4.8,
+    "reviews": 166,
+    "isNew": false,
+    "isBestSeller": false,
+    "colors": [
+      "Indigo",
+      "Maroon",
+      "Cream"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "inStock": true
+  },
+  {
+    "id": 5,
+    "name": "Women's Kolhapuri Leather Flats",
+    "slug": "womens-kolhapuri-leather-flats",
+    "category": "footwear",
+    "subcategory": "ethnic-flats",
+    "type": "footwear",
+    "price": 799,
+    "originalPrice": 1199,
+    "currency": "INR",
+    "image": "https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?auto=format&fit=crop&w=700&q=80",
+    "badge": "New Arrival",
+    "rating": 4.5,
+    "reviews": 203,
+    "isNew": true,
+    "isBestSeller": false,
+    "colors": [
+      "Black",
+      "Beige",
+      "Olive"
+    ],
+    "sizes": [
+      "UK 6",
+      "UK 7",
+      "UK 8",
+      "UK 9",
+      "UK 10"
+    ],
+    "inStock": true
+  },
+  {
+    "id": 6,
+    "name": "Women's Embroidered Potli Bag",
+    "slug": "womens-embroidered-potli-bag",
+    "category": "accessories",
+    "subcategory": "handbags",
+    "type": "accessory",
+    "price": 699,
+    "originalPrice": 999,
+    "currency": "INR",
+    "image": "https://images.unsplash.com/photo-1539109136881-3be0616acf4b?auto=format&fit=crop&w=700&q=80",
+    "badge": "",
+    "rating": 4.2,
+    "reviews": 240,
+    "isNew": false,
+    "isBestSeller": true,
+    "colors": [
+      "Rust",
+      "White",
+      "Green"
+    ],
+    "sizes": [
+      "One Size"
+    ],
+    "inStock": true
+  },
+  {
+    "id": 7,
+    "name": "Men's Khadi Cotton Casual Shirt",
+    "slug": "mens-khadi-cotton-casual-shirt",
+    "category": "men",
+    "subcategory": "shirts",
+    "type": "clothing",
+    "price": 1099,
+    "originalPrice": 1499,
+    "currency": "INR",
+    "image": "https://images.unsplash.com/photo-1525507119028-ed4c629a60a3?auto=format&fit=crop&w=700&q=80",
+    "badge": "",
+    "rating": 4.9,
+    "reviews": 277,
+    "isNew": false,
+    "isBestSeller": false,
+    "colors": [
+      "Indigo",
+      "Maroon",
+      "Cream"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "inStock": true
+  },
+  {
+    "id": 8,
+    "name": "Women's Kanchipuram Silk Saree",
+    "slug": "womens-kanchipuram-silk-saree",
+    "category": "women",
+    "subcategory": "sarees",
+    "type": "clothing",
+    "price": 4999,
+    "originalPrice": 6499,
+    "currency": "INR",
+    "image": "https://images.unsplash.com/photo-1490481651871-ab68de25d43d?auto=format&fit=crop&w=700&q=80",
+    "badge": "New Arrival",
+    "rating": 4.6,
+    "reviews": 34,
+    "isNew": true,
+    "isBestSeller": false,
+    "colors": [
+      "Black",
+      "Beige",
+      "Olive"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "inStock": true
+  },
+  {
+    "id": 9,
+    "name": "Men's Rajasthani Leather Mojari",
+    "slug": "mens-rajasthani-leather-mojari",
+    "category": "footwear",
+    "subcategory": "mojari",
+    "type": "footwear",
+    "price": 1199,
+    "originalPrice": 1599,
+    "currency": "INR",
+    "image": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=700&q=80",
+    "badge": "",
+    "rating": 4.3,
+    "reviews": 71,
+    "isNew": false,
+    "isBestSeller": true,
+    "colors": [
+      "Rust",
+      "White",
+      "Green"
+    ],
+    "sizes": [
+      "UK 6",
+      "UK 7",
+      "UK 8",
+      "UK 9",
+      "UK 10"
+    ],
+    "inStock": true
+  },
+  {
+    "id": 10,
+    "name": "Oxidised Silver Jhumka Earrings",
+    "slug": "oxidised-silver-jhumka-earrings",
+    "category": "accessories",
+    "subcategory": "jewellery",
+    "type": "accessory",
+    "price": 399,
+    "originalPrice": 599,
+    "currency": "INR",
+    "image": "https://images.unsplash.com/photo-1543163521-1bf539c55dd2?auto=format&fit=crop&w=700&q=80",
+    "badge": "",
+    "rating": 4.0,
+    "reviews": 108,
+    "isNew": false,
+    "isBestSeller": false,
+    "colors": [
+      "Indigo",
+      "Maroon",
+      "Cream"
+    ],
+    "sizes": [
+      "One Size"
+    ],
+    "inStock": true
+  },
+  {
+    "id": 11,
+    "name": "Women's Ajrakh Printed Suit Set",
+    "slug": "womens-ajrakh-printed-suit-set",
+    "category": "women",
+    "subcategory": "dress-material",
+    "type": "clothing",
+    "price": 1599,
+    "originalPrice": 2199,
+    "currency": "INR",
+    "image": "https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=700&q=80",
+    "badge": "New Arrival",
+    "rating": 4.7,
+    "reviews": 145,
+    "isNew": true,
+    "isBestSeller": false,
+    "colors": [
+      "Black",
+      "Beige",
+      "Olive"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "inStock": true
+  },
+  {
+    "id": 12,
+    "name": "Men's Lucknowi Embroidered Kurta",
+    "slug": "mens-lucknowi-embroidered-kurta",
+    "category": "men",
+    "subcategory": "kurtas",
+    "type": "clothing",
+    "price": 1799,
+    "originalPrice": 2399,
+    "currency": "INR",
+    "image": "https://images.unsplash.com/photo-1523170335258-f5ed11844a49?auto=format&fit=crop&w=700&q=80",
+    "badge": "",
+    "rating": 4.4,
+    "reviews": 182,
+    "isNew": false,
+    "isBestSeller": true,
+    "colors": [
+      "Rust",
+      "White",
+      "Green"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "inStock": true
+  },
+  {
+    "id": 13,
+    "name": "Women's Kalamkari Printed Cotton Top",
+    "slug": "womens-kalamkari-printed-cotton-top",
+    "category": "women",
+    "subcategory": "tops",
+    "type": "clothing",
+    "price": 799,
+    "originalPrice": 1099,
+    "currency": "INR",
+    "image": "https://images.unsplash.com/photo-1515562141207-7a88fb7ce338?auto=format&fit=crop&w=700&q=80",
+    "badge": "",
+    "rating": 4.1,
+    "reviews": 219,
+    "isNew": false,
+    "isBestSeller": false,
+    "colors": [
+      "Indigo",
+      "Maroon",
+      "Cream"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "inStock": true
+  },
+  {
+    "id": 14,
+    "name": "Hand Block Printed Cotton Dupatta",
+    "slug": "hand-block-printed-cotton-dupatta",
+    "category": "accessories",
+    "subcategory": "scarves",
+    "type": "accessory",
+    "price": 499,
+    "originalPrice": 799,
+    "currency": "INR",
+    "image": "https://images.unsplash.com/photo-1611652022419-a9419f74343d?auto=format&fit=crop&w=700&q=80",
+    "badge": "New Arrival",
+    "rating": 4.8,
+    "reviews": 256,
+    "isNew": true,
+    "isBestSeller": false,
+    "colors": [
+      "Black",
+      "Beige",
+      "Olive"
+    ],
+    "sizes": [
+      "One Size"
+    ],
+    "inStock": true
+  },
+  {
+    "id": 15,
+    "name": "Women's Embroidered Punjabi Jutti",
+    "slug": "womens-embroidered-punjabi-jutti",
+    "category": "footwear",
+    "subcategory": "sandals",
+    "type": "footwear",
+    "price": 999,
+    "originalPrice": 1399,
+    "currency": "INR",
+    "image": "https://images.unsplash.com/photo-1584917865442-de89df76afd3?auto=format&fit=crop&w=700&q=80",
+    "badge": "",
+    "rating": 4.5,
+    "reviews": 293,
+    "isNew": false,
+    "isBestSeller": true,
+    "colors": [
+      "Rust",
+      "White",
+      "Green"
+    ],
+    "sizes": [
+      "UK 6",
+      "UK 7",
+      "UK 8",
+      "UK 9",
+      "UK 10"
+    ],
+    "inStock": true
+  },
+  {
+    "id": 16,
+    "name": "Men's Slim Fit Cotton Chinos",
+    "slug": "mens-slim-fit-cotton-chinos",
+    "category": "men",
+    "subcategory": "trousers",
+    "type": "clothing",
+    "price": 1299,
+    "originalPrice": 1799,
+    "currency": "INR",
+    "image": "https://images.unsplash.com/photo-1548036328-c9fa89d128fa?auto=format&fit=crop&w=700&q=80",
+    "badge": "",
+    "rating": 4.2,
+    "reviews": 50,
+    "isNew": false,
+    "isBestSeller": false,
+    "colors": [
+      "Indigo",
+      "Maroon",
+      "Cream"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "inStock": true
+  },
+  {
+    "id": 17,
+    "name": "Women's Chanderi Woven Saree",
+    "slug": "womens-chanderi-woven-saree",
+    "category": "women",
+    "subcategory": "sarees",
+    "type": "clothing",
+    "price": 2899,
+    "originalPrice": 3899,
+    "currency": "INR",
+    "image": "https://images.unsplash.com/photo-1553062407-98eeb64c6a62?auto=format&fit=crop&w=700&q=80",
+    "badge": "New Arrival",
+    "rating": 4.9,
+    "reviews": 87,
+    "isNew": true,
+    "isBestSeller": false,
+    "colors": [
+      "Black",
+      "Beige",
+      "Olive"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "inStock": true
+  },
+  {
+    "id": 18,
+    "name": "Handwoven Jute Tote Bag",
+    "slug": "handwoven-jute-tote-bag",
+    "category": "accessories",
+    "subcategory": "bags",
+    "type": "accessory",
+    "price": 599,
+    "originalPrice": 899,
+    "currency": "INR",
+    "image": "https://images.unsplash.com/photo-1560343090-f0409e92791a?auto=format&fit=crop&w=700&q=80",
+    "badge": "",
+    "rating": 4.6,
+    "reviews": 124,
+    "isNew": false,
+    "isBestSeller": true,
+    "colors": [
+      "Rust",
+      "White",
+      "Green"
+    ],
+    "sizes": [
+      "One Size"
+    ],
+    "inStock": true
+  },
+  {
+    "id": 19,
+    "name": "Men's Nehru Collar Cotton Jacket",
+    "slug": "mens-nehru-collar-cotton-jacket",
+    "category": "men",
+    "subcategory": "jackets",
+    "type": "clothing",
+    "price": 1999,
+    "originalPrice": 2699,
+    "currency": "INR",
+    "image": "https://images.unsplash.com/photo-1600185365483-26d7a4cc7519?auto=format&fit=crop&w=700&q=80",
+    "badge": "",
+    "rating": 4.3,
+    "reviews": 161,
+    "isNew": false,
+    "isBestSeller": false,
+    "colors": [
+      "Indigo",
+      "Maroon",
+      "Cream"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "inStock": true
+  },
+  {
+    "id": 20,
+    "name": "Men's Everyday White Sneakers",
+    "slug": "mens-everyday-white-sneakers",
+    "category": "footwear",
+    "subcategory": "sneakers",
+    "type": "footwear",
+    "price": 1499,
+    "originalPrice": 1999,
+    "currency": "INR",
+    "image": "https://images.unsplash.com/photo-1608231387042-66d1773070a5?auto=format&fit=crop&w=700&q=80",
+    "badge": "New Arrival",
+    "rating": 4.0,
+    "reviews": 198,
+    "isNew": true,
+    "isBestSeller": false,
+    "colors": [
+      "Black",
+      "Beige",
+      "Olive"
+    ],
+    "sizes": [
+      "UK 6",
+      "UK 7",
+      "UK 8",
+      "UK 9",
+      "UK 10"
+    ],
+    "inStock": true
+  },
+  {
+    "id": 21,
+    "name": "Women's Festive Mirror Work Lehenga",
+    "slug": "womens-festive-mirror-work-lehenga",
+    "category": "women",
+    "subcategory": "lehengas",
+    "type": "clothing",
+    "price": 3999,
+    "originalPrice": 5299,
+    "currency": "INR",
+    "image": "https://images.unsplash.com/photo-1591047139829-d91aecb6caea?auto=format&fit=crop&w=700&q=80",
+    "badge": "",
+    "rating": 4.7,
+    "reviews": 235,
+    "isNew": false,
+    "isBestSeller": true,
+    "colors": [
+      "Rust",
+      "White",
+      "Green"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "inStock": true
+  },
+  {
+    "id": 22,
+    "name": "Temple Jewellery Pendant Necklace",
+    "slug": "temple-jewellery-pendant-necklace",
+    "category": "accessories",
+    "subcategory": "necklaces",
+    "type": "accessory",
+    "price": 899,
+    "originalPrice": 1299,
+    "currency": "INR",
+    "image": "https://images.unsplash.com/photo-1594633312681-425c7b97ccd1?auto=format&fit=crop&w=700&q=80",
+    "badge": "",
+    "rating": 4.4,
+    "reviews": 272,
+    "isNew": false,
+    "isBestSeller": false,
+    "colors": [
+      "Indigo",
+      "Maroon",
+      "Cream"
+    ],
+    "sizes": [
+      "16 inch",
+      "18 inch",
+      "20 inch"
+    ],
+    "inStock": true
+  },
+  {
+    "id": 23,
+    "name": "Men's Indigo Dabu Print Shirt",
+    "slug": "mens-indigo-dabu-print-shirt",
+    "category": "men",
+    "subcategory": "shirts",
+    "type": "clothing",
+    "price": 1199,
+    "originalPrice": 1599,
+    "currency": "INR",
+    "image": "https://images.unsplash.com/photo-1596755389378-c31d21fd1273?auto=format&fit=crop&w=700&q=80",
+    "badge": "New Arrival",
+    "rating": 4.1,
+    "reviews": 29,
+    "isNew": true,
+    "isBestSeller": false,
+    "colors": [
+      "Black",
+      "Beige",
+      "Olive"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "inStock": true
+  },
+  {
+    "id": 24,
+    "name": "Women's Cotton Kurta Pant Set",
+    "slug": "womens-cotton-kurta-pant-set",
+    "category": "women",
+    "subcategory": "kurta-sets",
+    "type": "clothing",
+    "price": 1699,
+    "originalPrice": 2299,
+    "currency": "INR",
+    "image": "https://images.unsplash.com/photo-1598554747436-c9293d6a588f?auto=format&fit=crop&w=700&q=80",
+    "badge": "",
+    "rating": 4.8,
+    "reviews": 66,
+    "isNew": false,
+    "isBestSeller": true,
+    "colors": [
+      "Rust",
+      "White",
+      "Green"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "inStock": true
+  },
+  {
+    "id": 25,
+    "name": "Women's Block Heel Sandals",
+    "slug": "womens-block-heel-sandals",
+    "category": "footwear",
+    "subcategory": "heels",
+    "type": "footwear",
+    "price": 1399,
+    "originalPrice": 1899,
+    "currency": "INR",
+    "image": "https://images.unsplash.com/photo-1603252110481-7ba873bf42ab?auto=format&fit=crop&w=700&q=80",
+    "badge": "",
+    "rating": 4.5,
+    "reviews": 103,
+    "isNew": false,
+    "isBestSeller": false,
+    "colors": [
+      "Indigo",
+      "Maroon",
+      "Cream"
+    ],
+    "sizes": [
+      "UK 6",
+      "UK 7",
+      "UK 8",
+      "UK 9",
+      "UK 10"
+    ],
+    "inStock": true
+  },
+  {
+    "id": 26,
+    "name": "Men's Genuine Leather Wallet",
+    "slug": "mens-genuine-leather-wallet",
+    "category": "accessories",
+    "subcategory": "wallets",
+    "type": "accessory",
+    "price": 699,
+    "originalPrice": 999,
+    "currency": "INR",
+    "image": "https://images.unsplash.com/photo-1584917865442-de89df76afd3?ixlib=rb-4.1.0&auto=format&fit=crop&w=700&q=80",
+    "badge": "New Arrival",
+    "rating": 4.2,
+    "reviews": 140,
+    "isNew": true,
+    "isBestSeller": false,
+    "colors": [
+      "Black",
+      "Beige",
+      "Olive"
+    ],
+    "sizes": [
+      "One Size"
+    ],
+    "inStock": true
+  },
+  {
+    "id": 27,
+    "name": "Women's Bandhani Printed Peplum Top",
+    "slug": "womens-bandhani-printed-peplum-top",
+    "category": "women",
+    "subcategory": "tops",
+    "type": "clothing",
+    "price": 899,
+    "originalPrice": 1299,
+    "currency": "INR",
+    "image": "https://images.unsplash.com/photo-1583743814966-8936f5b7be1a?auto=format&fit=crop&w=700&q=80",
+    "badge": "",
+    "rating": 4.9,
+    "reviews": 177,
+    "isNew": false,
+    "isBestSeller": true,
+    "colors": [
+      "Rust",
+      "White",
+      "Green"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "inStock": true
+  },
+  {
+    "id": 28,
+    "name": "Men's Traditional Cotton Veshti",
+    "slug": "mens-traditional-cotton-veshti",
+    "category": "men",
+    "subcategory": "dhotis",
+    "type": "clothing",
+    "price": 799,
+    "originalPrice": 1099,
+    "currency": "INR",
+    "image": "https://images.unsplash.com/photo-1602810318383-e386cc2a3ccf?auto=format&fit=crop&w=700&q=80",
+    "badge": "",
+    "rating": 4.6,
+    "reviews": 214,
+    "isNew": false,
+    "isBestSeller": false,
+    "colors": [
+      "Indigo",
+      "Maroon",
+      "Cream"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "inStock": true
+  },
+  {
+    "id": 29,
+    "name": "Men's Tan Leather Loafers",
+    "slug": "mens-tan-leather-loafers",
+    "category": "footwear",
+    "subcategory": "loafers",
+    "type": "footwear",
+    "price": 1799,
+    "originalPrice": 2399,
+    "currency": "INR",
+    "image": "https://images.unsplash.com/photo-1608256246200-53e635b5b65f?auto=format&fit=crop&w=700&q=80",
+    "badge": "New Arrival",
+    "rating": 4.3,
+    "reviews": 251,
+    "isNew": true,
+    "isBestSeller": false,
+    "colors": [
+      "Black",
+      "Beige",
+      "Olive"
+    ],
+    "sizes": [
+      "UK 6",
+      "UK 7",
+      "UK 8",
+      "UK 9",
+      "UK 10"
+    ],
+    "inStock": true
+  },
+  {
+    "id": 30,
+    "name": "Beaded Handmade Bracelet Set",
+    "slug": "beaded-handmade-bracelet-set",
+    "category": "accessories",
+    "subcategory": "bracelets",
+    "type": "accessory",
+    "price": 349,
+    "originalPrice": 549,
+    "currency": "INR",
+    "image": "https://images.unsplash.com/photo-1600185365483-26d7a4cc7519?ixlib=rb-4.1.0&auto=format&fit=crop&w=700&q=80",
+    "badge": "",
+    "rating": 4.0,
+    "reviews": 288,
+    "isNew": false,
+    "isBestSeller": true,
+    "colors": [
+      "Rust",
+      "White",
+      "Green"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L"
+    ],
+    "inStock": true
+  },
+  {
+    "id": 31,
+    "name": "Women's Linen Blend Saree",
+    "slug": "womens-linen-blend-saree",
+    "category": "women",
+    "subcategory": "sarees",
+    "type": "clothing",
+    "price": 1899,
+    "originalPrice": 2599,
+    "currency": "INR",
+    "image": "https://images.unsplash.com/photo-1590736969955-71cc94901144?auto=format&fit=crop&w=700&q=80",
+    "badge": "",
+    "rating": 4.7,
+    "reviews": 45,
+    "isNew": false,
+    "isBestSeller": false,
+    "colors": [
+      "Indigo",
+      "Maroon",
+      "Cream"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "inStock": true
+  },
+  {
+    "id": 32,
+    "name": "Men's Pathani Cotton Kurta Set",
+    "slug": "mens-pathani-cotton-kurta-set",
+    "category": "men",
+    "subcategory": "kurtas",
+    "type": "clothing",
+    "price": 2199,
+    "originalPrice": 2899,
+    "currency": "INR",
+    "image": "https://images.unsplash.com/photo-1603252109303-2751441dd157?auto=format&fit=crop&w=700&q=80",
+    "badge": "New Arrival",
+    "rating": 4.4,
+    "reviews": 82,
+    "isNew": true,
+    "isBestSeller": false,
+    "colors": [
+      "Black",
+      "Beige",
+      "Olive"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "inStock": true
+  },
+  {
+    "id": 33,
+    "name": "Women's Everyday Vegan Leather Flats",
+    "slug": "womens-everyday-vegan-leather-flats",
+    "category": "footwear",
+    "subcategory": "flats",
+    "type": "footwear",
+    "price": 699,
+    "originalPrice": 999,
+    "currency": "INR",
+    "image": "https://images.unsplash.com/photo-1603487742131-4160ec999306?auto=format&fit=crop&w=700&q=80",
+    "badge": "",
+    "rating": 4.1,
+    "reviews": 119,
+    "isNew": false,
+    "isBestSeller": true,
+    "colors": [
+      "Rust",
+      "White",
+      "Green"
+    ],
+    "sizes": [
+      "UK 6",
+      "UK 7",
+      "UK 8",
+      "UK 9",
+      "UK 10"
+    ],
+    "inStock": true
+  },
+  {
+    "id": 34,
+    "name": "Floral Fabric Hair Clip Set",
+    "slug": "floral-fabric-hair-clip-set",
+    "category": "accessories",
+    "subcategory": "hair-accessories",
+    "type": "accessory",
+    "price": 249,
+    "originalPrice": 399,
+    "currency": "INR",
+    "image": "https://images.unsplash.com/photo-1601924994987-69e26d50dc26?auto=format&fit=crop&w=700&q=80",
+    "badge": "",
+    "rating": 4.8,
+    "reviews": 156,
+    "isNew": false,
+    "isBestSeller": false,
+    "colors": [
+      "Indigo",
+      "Maroon",
+      "Cream"
+    ],
+    "sizes": [
+      "One Size"
+    ],
+    "inStock": true
+  },
+  {
+    "id": 35,
+    "name": "Women's Floral Anarkali Dress",
+    "slug": "womens-floral-anarkali-dress",
+    "category": "women",
+    "subcategory": "dresses",
+    "type": "clothing",
+    "price": 2299,
+    "originalPrice": 2999,
+    "currency": "INR",
+    "image": "https://images.unsplash.com/photo-1592878904946-b3cd8ae243d0?auto=format&fit=crop&w=700&q=80",
+    "badge": "New Arrival",
+    "rating": 4.5,
+    "reviews": 193,
+    "isNew": true,
+    "isBestSeller": false,
+    "colors": [
+      "Black",
+      "Beige",
+      "Olive"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "inStock": true
+  },
+  {
+    "id": 36,
+    "name": "Men's Dark Indigo Straight Fit Jeans",
+    "slug": "mens-dark-indigo-straight-fit-jeans",
+    "category": "men",
+    "subcategory": "jeans",
+    "type": "clothing",
+    "price": 1599,
+    "originalPrice": 2199,
+    "currency": "INR",
+    "image": "https://images.unsplash.com/photo-1618354691373-d851c5c3a990?auto=format&auto=format&fit=crop&w=700&q=80",
+    "badge": "",
+    "rating": 4.2,
+    "reviews": 230,
+    "isNew": false,
+    "isBestSeller": true,
+    "colors": [
+      "Rust",
+      "White",
+      "Green"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "inStock": true
+  },
+  {
+    "id": 37,
+    "name": "Classic Minimal Dial Wrist Watch",
+    "slug": "classic-minimal-dial-wrist-watch",
+    "category": "accessories",
+    "subcategory": "watches",
+    "type": "accessory",
+    "price": 1499,
+    "originalPrice": 1999,
+    "currency": "INR",
+    "image": "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=700&q=80",
+    "badge": "",
+    "rating": 4.9,
+    "reviews": 267,
+    "isNew": false,
+    "isBestSeller": false,
+    "colors": [
+      "Indigo",
+      "Maroon",
+      "Cream"
+    ],
+    "sizes": [
+      "38mm",
+      "40mm",
+      "42mm"
+    ],
+    "inStock": true
+  },
+  {
+    "id": 38,
+    "name": "Women's Brocade Festive Blouse",
+    "slug": "womens-brocade-festive-blouse",
+    "category": "women",
+    "subcategory": "blouses",
+    "type": "clothing",
+    "price": 999,
+    "originalPrice": 1399,
+    "currency": "INR",
+    "image": "https://images.unsplash.com/photo-1598033129183-c4f50c736f10?auto=format&auto=format&fit=crop&w=700&q=80",
+    "badge": "New Arrival",
+    "rating": 4.6,
+    "reviews": 24,
+    "isNew": true,
+    "isBestSeller": false,
+    "colors": [
+      "Black",
+      "Beige",
+      "Olive"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "inStock": true
+  },
+  {
+    "id": 39,
+    "name": "Men's Lightweight Running Shoes",
+    "slug": "mens-lightweight-running-shoes",
+    "category": "footwear",
+    "subcategory": "sports-shoes",
+    "type": "footwear",
+    "price": 1899,
+    "originalPrice": 2499,
+    "currency": "INR",
+    "image": "https://images.unsplash.com/photo-1553062407-98eeb64c6a62?auto=format&auto=format&fit=crop&w=700&q=80",
+    "badge": "",
+    "rating": 4.3,
+    "reviews": 61,
+    "isNew": false,
+    "isBestSeller": true,
+    "colors": [
+      "Rust",
+      "White",
+      "Green"
+    ],
+    "sizes": [
+      "UK 6",
+      "UK 7",
+      "UK 8",
+      "UK 9",
+      "UK 10"
+    ],
+    "inStock": true
+  },
+  {
+    "id": 40,
+    "name": "Men's Reversible Casual Belt",
+    "slug": "mens-reversible-casual-belt",
+    "category": "accessories",
+    "subcategory": "belts",
+    "type": "accessory",
+    "price": 499,
+    "originalPrice": 799,
+    "currency": "INR",
+    "image": "https://images.unsplash.com/photo-1584917865442-de89df76afd3?auto=format&auto=format&fit=crop&w=700&q=80",
+    "badge": "",
+    "rating": 4.0,
+    "reviews": 98,
+    "isNew": false,
+    "isBestSeller": false,
+    "colors": [
+      "Indigo",
+      "Maroon",
+      "Cream"
+    ],
+    "sizes": [
+      "28",
+      "30",
+      "32",
+      "34",
+      "36"
+    ],
+    "inStock": true
+  },
+  {
+    "id": 41,
+    "name": "Women's Punjabi Phulkari Suit Set",
+    "slug": "womens-punjabi-phulkari-suit-set",
+    "category": "women",
+    "subcategory": "suit-sets",
+    "type": "clothing",
+    "price": 1999,
+    "originalPrice": 2699,
+    "currency": "INR",
+    "image": "https://images.unsplash.com/photo-1596755389378-c31d21fd1273?auto=format&auto=format&fit=crop&w=700&q=80",
+    "badge": "New Arrival",
+    "rating": 4.7,
+    "reviews": 135,
+    "isNew": true,
+    "isBestSeller": false,
+    "colors": [
+      "Black",
+      "Beige",
+      "Olive"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "inStock": true
+  },
+  {
+    "id": 42,
+    "name": "Men's Cotton Printed Casual Shorts",
+    "slug": "mens-cotton-printed-casual-shorts",
+    "category": "men",
+    "subcategory": "shorts",
+    "type": "clothing",
+    "price": 699,
+    "originalPrice": 999,
+    "currency": "INR",
+    "image": "https://images.unsplash.com/photo-1515562141207-7a88fb7ce338?auto=format&auto=format&fit=crop&w=700&q=80",
+    "badge": "",
+    "rating": 4.4,
+    "reviews": 172,
+    "isNew": false,
+    "isBestSeller": true,
+    "colors": [
+      "Rust",
+      "White",
+      "Green"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "inStock": true
+  },
+  {
+    "id": 43,
+    "name": "Handcrafted Terracotta Drop Earrings",
+    "slug": "handcrafted-terracotta-drop-earrings",
+    "category": "accessories",
+    "subcategory": "earrings",
+    "type": "accessory",
+    "price": 299,
+    "originalPrice": 499,
+    "currency": "INR",
+    "image": "https://images.unsplash.com/photo-1539109136881-3be0616acf4b?auto=format&auto=format&fit=crop&w=700&q=80",
+    "badge": "",
+    "rating": 4.1,
+    "reviews": 209,
+    "isNew": false,
+    "isBestSeller": false,
+    "colors": [
+      "Indigo",
+      "Maroon",
+      "Cream"
+    ],
+    "sizes": [
+      "One Size"
+    ],
+    "inStock": true
+  },
+  {
+    "id": 44,
+    "name": "Women's Phulkari Embroidered Dupatta",
+    "slug": "womens-phulkari-embroidered-dupatta",
+    "category": "women",
+    "subcategory": "dupattas",
+    "type": "clothing",
+    "price": 899,
+    "originalPrice": 1299,
+    "currency": "INR",
+    "image": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&auto=format&fit=crop&w=700&q=80",
+    "badge": "New Arrival",
+    "rating": 4.8,
+    "reviews": 246,
+    "isNew": true,
+    "isBestSeller": false,
+    "colors": [
+      "Black",
+      "Beige",
+      "Olive"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "inStock": true
+  },
+  {
+    "id": 45,
+    "name": "Men's Soft Sole Everyday Sandals",
+    "slug": "mens-soft-sole-everyday-sandals",
+    "category": "footwear",
+    "subcategory": "slippers",
+    "type": "footwear",
+    "price": 599,
+    "originalPrice": 899,
+    "currency": "INR",
+    "image": "https://images.unsplash.com/photo-1600185365483-26d7a4cc7519?auto=format&auto=format&fit=crop&w=700&q=80",
+    "badge": "",
+    "rating": 4.5,
+    "reviews": 283,
+    "isNew": false,
+    "isBestSeller": true,
+    "colors": [
+      "Rust",
+      "White",
+      "Green"
+    ],
+    "sizes": [
+      "UK 6",
+      "UK 7",
+      "UK 8",
+      "UK 9",
+      "UK 10"
+    ],
+    "inStock": true
+  },
+  {
+    "id": 46,
+    "name": "Men's Textured Bandhgala Jacket",
+    "slug": "mens-textured-bandhgala-jacket",
+    "category": "men",
+    "subcategory": "blazers-suits",
+    "type": "clothing",
+    "price": 2799,
+    "originalPrice": 3699,
+    "currency": "INR",
+    "image": "https://images.unsplash.com/photo-1490481651871-ab68de25d43d?auto=format&auto=format&fit=crop&w=700&q=80",
+    "badge": "",
+    "rating": 4.2,
+    "reviews": 40,
+    "isNew": false,
+    "isBestSeller": false,
+    "colors": [
+      "Indigo",
+      "Maroon",
+      "Cream"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "inStock": true
+  },
+  {
+    "id": 47,
+    "name": "Women's Printed Cotton Maxi Skirt",
+    "slug": "womens-printed-cotton-maxi-skirt",
+    "category": "women",
+    "subcategory": "skirts",
+    "type": "clothing",
+    "price": 1099,
+    "originalPrice": 1499,
+    "currency": "INR",
+    "image": "https://images.unsplash.com/photo-1529139574466-a303027c1d8b?auto=format&auto=format&fit=crop&w=700&q=80",
+    "badge": "New Arrival",
+    "rating": 4.9,
+    "reviews": 77,
+    "isNew": true,
+    "isBestSeller": false,
+    "colors": [
+      "Black",
+      "Beige",
+      "Olive"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "inStock": true
+  },
+  {
+    "id": 48,
+    "name": "Women's Quilted Sling Bag",
+    "slug": "womens-quilted-sling-bag",
+    "category": "accessories",
+    "subcategory": "bags",
+    "type": "accessory",
+    "price": 1199,
+    "originalPrice": 1599,
+    "currency": "INR",
+    "image": "https://images.unsplash.com/photo-1548036328-c9fa89d128fa?auto=format&auto=format&fit=crop&w=700&q=80",
+    "badge": "",
+    "rating": 4.6,
+    "reviews": 114,
+    "isNew": false,
+    "isBestSeller": true,
+    "colors": [
+      "Rust",
+      "White",
+      "Green"
+    ],
+    "sizes": [
+      "One Size"
+    ],
+    "inStock": true
+  },
+  {
+    "id": 49,
+    "name": "Women's Punjabi Embroidered Jutti",
+    "slug": "womens-punjabi-embroidered-jutti",
+    "category": "footwear",
+    "subcategory": "juttis",
+    "type": "footwear",
+    "price": 1099,
+    "originalPrice": 1499,
+    "currency": "INR",
+    "image": "https://images.unsplash.com/photo-1608231387042-66d1773070a5?auto=format&auto=format&fit=crop&w=700&q=80",
+    "badge": "",
+    "rating": 4.3,
+    "reviews": 151,
+    "isNew": false,
+    "isBestSeller": false,
+    "colors": [
+      "Indigo",
+      "Maroon",
+      "Cream"
+    ],
+    "sizes": [
+      "UK 6",
+      "UK 7",
+      "UK 8",
+      "UK 9",
+      "UK 10"
+    ],
+    "inStock": true
+  },
+  {
+    "id": 50,
+    "name": "Women's Cotton Ethnic Co-ord Set",
+    "slug": "womens-cotton-ethnic-co-ord-set",
+    "category": "women",
+    "subcategory": "co-ord-sets",
+    "type": "clothing",
+    "price": 1799,
+    "originalPrice": 2399,
+    "currency": "INR",
+    "image": "https://images.unsplash.com/photo-1525507119028-ed4c629a60a3?auto=format&auto=format&fit=crop&w=700&q=80",
+    "badge": "New Arrival",
+    "rating": 4.0,
+    "reviews": 188,
+    "isNew": true,
+    "isBestSeller": false,
+    "colors": [
+      "Black",
+      "Beige",
+      "Olive"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "inStock": true
+  }
+  ,
+  {
+    "id": 247,
+    "name": "Ratan Black Chanderi Embroidered Jacket And Kurta Set",
+    "slug": "ratan-black-chanderi-embroidered-jacket-and-kurta-set-247",
+    "category": "men",
+    "subcategory": "kurta-sets",
+    "type": "clothing",
+    "price": 5999,
+    "originalPrice": 5999,
+    "currency": "INR",
+    "image": "https://www.aachho.com/cdn/shop/files/1_e310cab9-c942-4808-90d8-1df82e8508ec.jpg?v=1792063303&width=1080",
+    "badge": "Festive Wear",
+    "rating": 4.7,
+    "reviews": 38,
+    "isNew": false,
+    "isBestSeller": false,
+    "colors": [
+      "Black"
+    ],
+    "sizes": [
+      "36",
+      "38",
+      "40",
+      "42",
+      "44",
+      "46"
+    ],
+    "inStock": true,
+    "ratingSource": "demo",
+    "reviewsSource": "demo"
+  },
+  {
+    "id": 248,
+    "name": "Ruhansh Pink Chanderi Embroidered Jacket And Kurta Set",
+    "slug": "ruhansh-pink-chanderi-embroidered-jacket-and-kurta-set-248",
+    "category": "men",
+    "subcategory": "kurta-sets",
+    "type": "clothing",
+    "price": 4699,
+    "originalPrice": 4699,
+    "currency": "INR",
+    "image": "https://www.aachho.com/cdn/shop/files/1_67e978fa-4046-434b-a44a-16e65a9812a1.jpg?v=1792063289&width=1080",
+    "badge": "Festive Wear",
+    "rating": 4.6,
+    "reviews": 24,
+    "isNew": false,
+    "isBestSeller": false,
+    "colors": [
+      "Pink"
+    ],
+    "sizes": [
+      "36",
+      "38",
+      "40",
+      "42",
+      "44",
+      "46"
+    ],
+    "inStock": true,
+    "ratingSource": "demo",
+    "reviewsSource": "demo"
+  },
+  {
+    "id": 249,
+    "name": "Geet Off-White Chanderi Embroidered Jacket And Kurta Set",
+    "slug": "geet-off-white-chanderi-embroidered-jacket-and-kurta-set-249",
+    "category": "men",
+    "subcategory": "kurta-sets",
+    "type": "clothing",
+    "price": 4499,
+    "originalPrice": 4499,
+    "currency": "INR",
+    "image": "https://www.aachho.com/cdn/shop/files/1_c793fcde-e684-4949-997c-e3183793f8a7.jpg?v=1792063272&width=1080",
+    "badge": "Festive Wear",
+    "rating": 4.8,
+    "reviews": 51,
+    "isNew": false,
+    "isBestSeller": false,
+    "colors": [
+      "Off White"
+    ],
+    "sizes": [
+      "36",
+      "38",
+      "40",
+      "42",
+      "44",
+      "46"
+    ],
+    "inStock": true,
+    "ratingSource": "demo",
+    "reviewsSource": "demo"
+  },
+  {
+    "id": 250,
+    "name": "Vishnu Navy Chanderi Embroidered Jacket And Kurta Set",
+    "slug": "vishnu-navy-chanderi-embroidered-jacket-and-kurta-set-250",
+    "category": "men",
+    "subcategory": "kurta-sets",
+    "type": "clothing",
+    "price": 6499,
+    "originalPrice": 6499,
+    "currency": "INR",
+    "image": "https://www.aachho.com/cdn/shop/files/1_c847db05-66ef-46fc-b825-d1c3bf1bf836.jpg?v=1792063256&width=1080",
+    "badge": "Festive Wear",
+    "rating": 4.5,
+    "reviews": 19,
+    "isNew": false,
+    "isBestSeller": false,
+    "colors": [
+      "Navy Blue"
+    ],
+    "sizes": [
+      "36",
+      "38",
+      "40",
+      "42",
+      "44",
+      "46"
+    ],
+    "inStock": true,
+    "ratingSource": "demo",
+    "reviewsSource": "demo"
+  },
+  {
+    "id": 251,
+    "name": "Harivaan Green Silk Embroidered Kurta",
+    "slug": "harivaan-green-silk-embroidered-kurta-251",
+    "category": "men",
+    "subcategory": "kurtas",
+    "type": "clothing",
+    "price": 2999,
+    "originalPrice": 2999,
+    "currency": "INR",
+    "image": "https://www.aachho.com/cdn/shop/files/1_17cbdcaf-98ee-4e91-b8af-2077b57e38d7.jpg?v=1792063242&width=1080",
+    "badge": "Festive Wear",
+    "rating": 4.7,
+    "reviews": 67,
+    "isNew": false,
+    "isBestSeller": false,
+    "colors": [
+      "Green"
+    ],
+    "sizes": [
+      "36",
+      "38",
+      "40",
+      "42",
+      "44",
+      "46"
+    ],
+    "inStock": true,
+    "ratingSource": "demo",
+    "reviewsSource": "demo"
+  },
+  {
+    "id": 252,
+    "name": "Damodar Brown Chanderi Embroidered Kurta",
+    "slug": "damodar-brown-chanderi-embroidered-kurta-252",
+    "category": "men",
+    "subcategory": "kurtas",
+    "type": "clothing",
+    "price": 2899,
+    "originalPrice": 2899,
+    "currency": "INR",
+    "image": "https://www.aachho.com/cdn/shop/files/1_429c9595-6821-4c0d-a05a-bd4f4fcd2b49.jpg?v=1792063225&width=1080",
+    "badge": "Festive Wear",
+    "rating": 4.6,
+    "reviews": 42,
+    "isNew": false,
+    "isBestSeller": false,
+    "colors": [
+      "Brown"
+    ],
+    "sizes": [
+      "36",
+      "38",
+      "40",
+      "42",
+      "44",
+      "46"
+    ],
+    "inStock": true,
+    "ratingSource": "demo",
+    "reviewsSource": "demo"
+  },
+  {
+    "id": 253,
+    "name": "Shridhar Brown Chanderi Embroidered Kurta",
+    "slug": "shridhar-brown-chanderi-embroidered-kurta-253",
+    "category": "men",
+    "subcategory": "kurtas",
+    "type": "clothing",
+    "price": 4199,
+    "originalPrice": 4199,
+    "currency": "INR",
+    "image": "https://www.aachho.com/cdn/shop/files/1_77884468-f7b3-4305-8327-8877054d9c6c.jpg?v=1792063210&width=1080",
+    "badge": "Festive Wear",
+    "rating": 4.8,
+    "reviews": 83,
+    "isNew": false,
+    "isBestSeller": false,
+    "colors": [
+      "Brown"
+    ],
+    "sizes": [
+      "36",
+      "38",
+      "40",
+      "42",
+      "44",
+      "46"
+    ],
+    "inStock": true,
+    "ratingSource": "demo",
+    "reviewsSource": "demo"
+  },
+  {
+    "id": 254,
+    "name": "Prem Teal Chanderi Embroidered Kurta",
+    "slug": "prem-teal-chanderi-embroidered-kurta-254",
+    "category": "men",
+    "subcategory": "kurtas",
+    "type": "clothing",
+    "price": 3799,
+    "originalPrice": 3799,
+    "currency": "INR",
+    "image": "https://www.aachho.com/cdn/shop/files/1_1db7a2b4-8dc1-45fb-823b-0c97c76cee47.jpg?v=1792063195&width=1080",
+    "badge": "Festive Wear",
+    "rating": 4.5,
+    "reviews": 31,
+    "isNew": false,
+    "isBestSeller": false,
+    "colors": [
+      "Teal"
+    ],
+    "sizes": [
+      "36",
+      "38",
+      "40",
+      "42",
+      "44",
+      "46"
+    ],
+    "inStock": true,
+    "ratingSource": "demo",
+    "reviewsSource": "demo"
+  },
+  {
+    "id": 255,
+    "name": "Mukund Grey Chanderi Embroidered Kurta",
+    "slug": "mukund-grey-chanderi-embroidered-kurta-255",
+    "category": "men",
+    "subcategory": "kurtas",
+    "type": "clothing",
+    "price": 2499,
+    "originalPrice": 2499,
+    "currency": "INR",
+    "image": "https://www.aachho.com/cdn/shop/files/1_d3e09b87-1e1d-4ba5-8df4-714eebb08c44.jpg?v=1792063179&width=1080",
+    "badge": "Festive Wear",
+    "rating": 4.6,
+    "reviews": 28,
+    "isNew": false,
+    "isBestSeller": false,
+    "colors": [
+      "Grey"
+    ],
+    "sizes": [
+      "36",
+      "38",
+      "40",
+      "42",
+      "44",
+      "46"
+    ],
+    "inStock": true,
+    "ratingSource": "demo",
+    "reviewsSource": "demo"
+  },
+  {
+    "id": 256,
+    "name": "Padmesh Grey Chanderi Embroidered Kurta",
+    "slug": "padmesh-grey-chanderi-embroidered-kurta-256",
+    "category": "men",
+    "subcategory": "kurtas",
+    "type": "clothing",
+    "price": 2999,
+    "originalPrice": 2999,
+    "currency": "INR",
+    "image": "https://www.aachho.com/cdn/shop/files/1_8f916e6d-5a52-4f2e-9b63-7837304fc78f.jpg?v=1792063161&width=1080",
+    "badge": "Festive Wear",
+    "rating": 4.7,
+    "reviews": 46,
+    "isNew": false,
+    "isBestSeller": false,
+    "colors": [
+      "Grey"
+    ],
+    "sizes": [
+      "36",
+      "38",
+      "40",
+      "42",
+      "44",
+      "46"
+    ],
+    "inStock": true,
+    "ratingSource": "demo",
+    "reviewsSource": "demo"
+  },
+  {
+    "id": 257,
+    "name": "Vardhan Mustard Chanderi Embroidered Kurta",
+    "slug": "vardhan-mustard-chanderi-embroidered-kurta-257",
+    "category": "men",
+    "subcategory": "kurtas",
+    "type": "clothing",
+    "price": 3799,
+    "originalPrice": 3799,
+    "currency": "INR",
+    "image": "https://www.aachho.com/cdn/shop/files/1_d254621e-81e8-4e75-bb51-2e6c4980f910.jpg?v=1792063143&width=1080",
+    "badge": "Festive Wear",
+    "rating": 4.8,
+    "reviews": 57,
+    "isNew": false,
+    "isBestSeller": false,
+    "colors": [
+      "Mustard"
+    ],
+    "sizes": [
+      "36",
+      "38",
+      "40",
+      "42",
+      "44",
+      "46"
+    ],
+    "inStock": true,
+    "ratingSource": "demo",
+    "reviewsSource": "demo"
+  },
+  {
+    "id": 258,
+    "name": "Shreyas Maroon Chanderi Embroidered Kurta",
+    "slug": "shreyas-maroon-chanderi-embroidered-kurta-258",
+    "category": "men",
+    "subcategory": "kurtas",
+    "type": "clothing",
+    "price": 3699,
+    "originalPrice": 3699,
+    "currency": "INR",
+    "image": "https://www.aachho.com/cdn/shop/files/1_8a094cdd-dafa-4afa-a053-b18584982050.jpg?v=1792063127&width=1080",
+    "badge": "Festive Wear",
+    "rating": 4.6,
+    "reviews": 39,
+    "isNew": false,
+    "isBestSeller": false,
+    "colors": [
+      "Maroon"
+    ],
+    "sizes": [
+      "36",
+      "38",
+      "40",
+      "42",
+      "44",
+      "46"
+    ],
+    "inStock": true,
+    "ratingSource": "demo",
+    "reviewsSource": "demo"
+  },
+  {
+    "id": 259,
+    "name": "Kuber Yellow Chanderi Embroidered Kurta",
+    "slug": "kuber-yellow-chanderi-embroidered-kurta-259",
+    "category": "men",
+    "subcategory": "kurtas",
+    "type": "clothing",
+    "price": 2499,
+    "originalPrice": 2499,
+    "currency": "INR",
+    "image": "https://www.aachho.com/cdn/shop/files/1_bbd9872d-bcb4-4795-acb8-25ea5f1ade45.jpg?v=1792063109&width=1080",
+    "badge": "Festive Wear",
+    "rating": 4.5,
+    "reviews": 22,
+    "isNew": false,
+    "isBestSeller": false,
+    "colors": [
+      "Yellow"
+    ],
+    "sizes": [
+      "36",
+      "38",
+      "40",
+      "42",
+      "44",
+      "46"
+    ],
+    "inStock": true,
+    "ratingSource": "demo",
+    "reviewsSource": "demo"
+  },
+  {
+    "id": 260,
+    "name": "Divakar Brown Chanderi Embroidered Kurta",
+    "slug": "divakar-brown-chanderi-embroidered-kurta-260",
+    "category": "men",
+    "subcategory": "kurtas",
+    "type": "clothing",
+    "price": 3999,
+    "originalPrice": 3999,
+    "currency": "INR",
+    "image": "https://www.aachho.com/cdn/shop/files/1_6cf68853-9e0a-47a9-9245-cb0247ce7838.jpg?v=1792063094&width=1080",
+    "badge": "Festive Wear",
+    "rating": 4.7,
+    "reviews": 61,
+    "isNew": false,
+    "isBestSeller": false,
+    "colors": [
+      "Brown"
+    ],
+    "sizes": [
+      "36",
+      "38",
+      "40",
+      "42",
+      "44",
+      "46"
+    ],
+    "inStock": true,
+    "ratingSource": "demo",
+    "reviewsSource": "demo"
+  },
+  {
+    "id": 261,
+    "name": "Prabhas Purple Chanderi Embroidered Kurta",
+    "slug": "prabhas-purple-chanderi-embroidered-kurta-261",
+    "category": "men",
+    "subcategory": "kurtas",
+    "type": "clothing",
+    "price": 3999,
+    "originalPrice": 3999,
+    "currency": "INR",
+    "image": "https://www.aachho.com/cdn/shop/files/1_4316bc32-d429-416d-8e46-4a304b939317.jpg?v=1792063074&width=1080",
+    "badge": "Festive Wear",
+    "rating": 4.8,
+    "reviews": 44,
+    "isNew": false,
+    "isBestSeller": false,
+    "colors": [
+      "Purple"
+    ],
+    "sizes": [
+      "36",
+      "38",
+      "40",
+      "42",
+      "44",
+      "46"
+    ],
+    "inStock": true,
+    "ratingSource": "demo",
+    "reviewsSource": "demo"
+  },
+  {
+    "id": 262,
+    "name": "Bajrang Mustard Chanderi Embroidered Kurta",
+    "slug": "bajrang-mustard-chanderi-embroidered-kurta-262",
+    "category": "men",
+    "subcategory": "kurtas",
+    "type": "clothing",
+    "price": 3699,
+    "originalPrice": 3699,
+    "currency": "INR",
+    "image": "https://www.aachho.com/cdn/shop/files/1_33c7ed1c-93da-4e20-aaf5-d84956218d91.jpg?v=1792063060&width=1080",
+    "badge": "Festive Wear",
+    "rating": 4.6,
+    "reviews": 35,
+    "isNew": false,
+    "isBestSeller": false,
+    "colors": [
+      "Mustard"
+    ],
+    "sizes": [
+      "36",
+      "38",
+      "40",
+      "42",
+      "44",
+      "46"
+    ],
+    "inStock": true,
+    "ratingSource": "demo",
+    "reviewsSource": "demo"
+  },
+  {
+    "id": 263,
+    "name": "Devdas Pink Silk Embroidered Kurta",
+    "slug": "devdas-pink-silk-embroidered-kurta-263",
+    "category": "men",
+    "subcategory": "kurtas",
+    "type": "clothing",
+    "price": 2999,
+    "originalPrice": 2999,
+    "currency": "INR",
+    "image": "https://www.aachho.com/cdn/shop/files/1_d25e0d6b-9998-4b2f-85fc-b1404312ff34.jpg?v=1792063043&width=1080",
+    "badge": "Festive Wear",
+    "rating": 4.7,
+    "reviews": 72,
+    "isNew": false,
+    "isBestSeller": false,
+    "colors": [
+      "Pink"
+    ],
+    "sizes": [
+      "36",
+      "38",
+      "40",
+      "42",
+      "44",
+      "46"
+    ],
+    "inStock": true,
+    "ratingSource": "demo",
+    "reviewsSource": "demo"
+  },
+  {
+    "id": 264,
+    "name": "Kaushik Rust Orange Silk Embroidered Kurta",
+    "slug": "kaushik-rust-orange-silk-embroidered-kurta-264",
+    "category": "men",
+    "subcategory": "kurtas",
+    "type": "clothing",
+    "price": 2999,
+    "originalPrice": 2999,
+    "currency": "INR",
+    "image": "https://www.aachho.com/cdn/shop/files/1_93cafdf1-5b05-4c77-9d40-5462bb214f9f.jpg?v=1792063026&width=1080",
+    "badge": "Festive Wear",
+    "rating": 4.5,
+    "reviews": 26,
+    "isNew": false,
+    "isBestSeller": false,
+    "colors": [
+      "Rust Orange"
+    ],
+    "sizes": [
+      "36",
+      "38",
+      "40",
+      "42",
+      "44",
+      "46"
+    ],
+    "inStock": true,
+    "ratingSource": "demo",
+    "reviewsSource": "demo"
+  },
+  {
+    "id": 265,
+    "name": "Trilok Sage Chanderi Embroidered Kurta",
+    "slug": "trilok-sage-chanderi-embroidered-kurta-265",
+    "category": "men",
+    "subcategory": "kurtas",
+    "type": "clothing",
+    "price": 2499,
+    "originalPrice": 2499,
+    "currency": "INR",
+    "image": "https://www.aachho.com/cdn/shop/files/1_99a1ed32-c650-46ef-8261-06e8e0e0a560.jpg?v=1792063010&width=1080",
+    "badge": "Festive Wear",
+    "rating": 4.8,
+    "reviews": 49,
+    "isNew": false,
+    "isBestSeller": false,
+    "colors": [
+      "Sage Green"
+    ],
+    "sizes": [
+      "36",
+      "38",
+      "40",
+      "42",
+      "44",
+      "46"
+    ],
+    "inStock": true,
+    "ratingSource": "demo",
+    "reviewsSource": "demo"
+  },
+  {
+    "id": 266,
+    "name": "Shankar Black Chanderi Embroidered Kurta",
+    "slug": "shankar-black-chanderi-embroidered-kurta-266",
+    "category": "men",
+    "subcategory": "kurtas",
+    "type": "clothing",
+    "price": 3299,
+    "originalPrice": 3299,
+    "currency": "INR",
+    "image": "https://www.aachho.com/cdn/shop/files/1_2e9157e3-567a-47d8-b82b-593888f1d359.jpg?v=1792062992&width=1080",
+    "badge": "Festive Wear",
+    "rating": 4.6,
+    "reviews": 33,
+    "isNew": false,
+    "isBestSeller": false,
+    "colors": [
+      "Black"
+    ],
+    "sizes": [
+      "36",
+      "38",
+      "40",
+      "42",
+      "44",
+      "46"
+    ],
+    "inStock": true,
+    "ratingSource": "demo",
+    "reviewsSource": "demo"
+  }
+  ,
+  {
+    "id": 267,
+    "name": "Moonlight Charm Black Cotton Printed Dress",
+    "slug": "moonlight-charm-black-cotton-printed-dress-267",
+    "category": "women",
+    "subcategory": "dresses",
+    "type": "clothing",
+    "price": 1378,
+    "originalPrice": 2756,
+    "currency": "INR",
+    "image": "https://www.aachho.com/cdn/shop/files/1_bcf2ffcf-06e0-4895-af50-07f2da389de4.png?v=1768879440&width=1080",
+    "badge": "Sale",
+    "rating": 4.8,
+    "reviews": 8,
+    "isNew": false,
+    "isBestSeller": false,
+    "colors": [
+      "Black"
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "2XL",
+      "3XL",
+      "4XL",
+      "5XL"
+    ],
+    "inStock": true,
+    "productUrl": "https://www.aachho.com/collections/womens-wear/products/moonlight-charm-black-cotton-printed-dress",
+    "ratingSource": "Aachho product page",
+    "reviewsSource": "Aachho product page"
+  },
+  {
+    "id": 268,
+    "name": "Tawny Brown Handblock Suit Set",
+    "slug": "tawny-brown-handblock-suit-set-268",
+    "category": "women",
+    "subcategory": "suit-sets",
+    "type": "clothing",
+    "price": 2226,
+    "originalPrice": 11130,
+    "currency": "INR",
+    "image": "https://www.aachho.com/cdn/shop/files/1_754f2c16-9b99-4012-913a-791c5a324e17.jpg?v=1768080330&width=1080",
+    "badge": "Sale",
+    "rating": 4.8,
+    "reviews": 68,
+    "isNew": false,
+    "isBestSeller": false,
+    "colors": [
+      "Brown"
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "2XL",
+      "3XL",
+      "4XL",
+      "5XL"
+    ],
+    "inStock": true,
+    "productUrl": "https://www.aachho.com/collections/womens-wear/products/tawny-brown-handblock-suit-set",
+    "ratingSource": "Aachho product page",
+    "reviewsSource": "Aachho product page"
+  },
+  {
+    "id": 269,
+    "name": "Peach Mystery Handpainted Silk Coord Set",
+    "slug": "peach-mystery-handpainted-silk-coord-set-269",
+    "category": "women",
+    "subcategory": "coord-sets",
+    "type": "clothing",
+    "price": 1963,
+    "originalPrice": 5609,
+    "currency": "INR",
+    "image": "https://www.aachho.com/cdn/shop/files/3_831657fe-95bb-4051-b907-336917f820d1.jpg?v=1768811940&width=1080",
+    "badge": "Sale",
+    "rating": 4.8,
+    "reviews": 31,
+    "isNew": false,
+    "isBestSeller": false,
+    "colors": [
+      "Peach"
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "2XL",
+      "3XL",
+      "4XL",
+      "5XL"
+    ],
+    "inStock": true,
+    "productUrl": "https://www.aachho.com/collections/womens-wear/products/peach-mystery-handpainted-silk-coord-set",
+    "ratingSource": "Aachho product page",
+    "reviewsSource": "Aachho product page"
+  },
+  {
+    "id": 270,
+    "name": "Sherrie Haze Red Muslin Printed Dress",
+    "slug": "sherrie-haze-red-muslin-printed-dress-270",
+    "category": "women",
+    "subcategory": "dresses",
+    "type": "clothing",
+    "price": 1715,
+    "originalPrice": 5717,
+    "currency": "INR",
+    "image": "https://www.aachho.com/cdn/shop/files/1_ff1003f9-e415-482a-8d8c-162ae24e569e.jpg?v=1768879330&width=1080",
+    "badge": "Sale",
+    "rating": 4.8,
+    "reviews": 11,
+    "isNew": false,
+    "isBestSeller": false,
+    "colors": [
+      "Red"
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "2XL",
+      "3XL",
+      "4XL",
+      "5XL"
+    ],
+    "inStock": true,
+    "productUrl": "https://www.aachho.com/collections/womens-wear/products/sherrie-haze-red-cotton-printed-dress",
+    "ratingSource": "Aachho product page",
+    "reviewsSource": "Aachho product page"
+  },
+  {
+    "id": 271,
+    "name": "Yellow Slice Handpainted Lehenga Set",
+    "slug": "yellow-slice-handpainted-lehenga-set-271",
+    "category": "women",
+    "subcategory": "lehenga-sets",
+    "type": "clothing",
+    "price": 5407,
+    "originalPrice": 10814,
+    "currency": "INR",
+    "image": "https://www.aachho.com/cdn/shop/products/69_60b6690f-a768-462d-aed4-666345cf8f8b.png?v=1768711390&width=1080",
+    "badge": "Sale",
+    "rating": 4.9,
+    "reviews": 30,
+    "isNew": false,
+    "isBestSeller": false,
+    "colors": [
+      "Yellow"
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "2XL",
+      "3XL",
+      "4XL",
+      "5XL"
+    ],
+    "inStock": true,
+    "productUrl": "https://www.aachho.com/collections/womens-wear/products/yellow-slice-handpainted-lehenga-set",
+    "ratingSource": "Aachho product page",
+    "reviewsSource": "Aachho product page"
+  },
+  {
+    "id": 272,
+    "name": "Kevai Dark Green Embroidered Anokha Suit Set",
+    "slug": "kevai-dark-green-embroidered-anokha-suit-set-272",
+    "category": "women",
+    "subcategory": "suit-sets",
+    "type": "clothing",
+    "price": 4364,
+    "originalPrice": 12469,
+    "currency": "INR",
+    "image": "https://www.aachho.com/cdn/shop/files/1_71cd9c9e-8255-4137-84e9-465f4e978699.jpg?v=1768819964&width=1080",
+    "badge": "Sale",
+    "rating": 4.9,
+    "reviews": 10,
+    "isNew": false,
+    "isBestSeller": false,
+    "colors": [
+      "Dark Green"
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "2XL",
+      "3XL",
+      "4XL",
+      "5XL"
+    ],
+    "inStock": true,
+    "productUrl": "https://www.aachho.com/collections/womens-wear/products/kevai-dark-green-embroidered-anokha-suit-set",
+    "ratingSource": "Aachho product page",
+    "reviewsSource": "Aachho product page"
+  },
+  {
+    "id": 273,
+    "name": "Agni Yellow Leheriya Organza Pre Draped Saree",
+    "slug": "agni-yellow-leheriya-organza-pre-draped-saree-273",
+    "category": "women",
+    "subcategory": "pre-draped-sarees",
+    "type": "clothing",
+    "price": 5206,
+    "originalPrice": 10412,
+    "currency": "INR",
+    "image": "https://www.aachho.com/cdn/shop/files/1_efea5420-2d66-4a94-9131-cfe04c4b45bf.jpg?v=1768818583&width=1080",
+    "badge": "Sale",
+    "rating": 4.9,
+    "reviews": 11,
+    "isNew": false,
+    "isBestSeller": false,
+    "colors": [
+      "Yellow"
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "2XL",
+      "3XL",
+      "4XL",
+      "5XL"
+    ],
+    "inStock": true,
+    "productUrl": "https://www.aachho.com/collections/womens-wear/products/agni-yellow-leheriya-organza-pre-draped-saree",
+    "ratingSource": "Aachho product page",
+    "reviewsSource": "Aachho product page"
+  },
+  {
+    "id": 274,
+    "name": "Raas White Embroidered Chanderi Sharara Set",
+    "slug": "raas-white-embroidered-chanderi-sharara-set-274",
+    "category": "women",
+    "subcategory": "sharara-sets",
+    "type": "clothing",
+    "price": 3229,
+    "originalPrice": 8073,
+    "currency": "INR",
+    "image": "https://www.aachho.com/cdn/shop/files/3_2da833b9-f933-44f7-86aa-8a13b0fc6487.jpg?v=1768819022&width=1080",
+    "badge": "Sale",
+    "rating": 0,
+    "reviews": 0,
+    "isNew": false,
+    "isBestSeller": false,
+    "colors": [
+      "White"
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "2XL",
+      "3XL",
+      "4XL",
+      "5XL"
+    ],
+    "inStock": true,
+    "productUrl": "https://www.aachho.com/collections/womens-wear/products/raas-white-embroidered-chanderi-sharara-set",
+    "ratingSource": "Aachho product page",
+    "reviewsSource": "Aachho product page"
+  },
+  {
+    "id": 275,
+    "name": "Mishika Pink Bandhani Silk Suit Set",
+    "slug": "mishika-pink-bandhani-silk-suit-set-275",
+    "category": "women",
+    "subcategory": "suit-sets",
+    "type": "clothing",
+    "price": 2499,
+    "originalPrice": 4998,
+    "currency": "INR",
+    "image": "https://www.aachho.com/cdn/shop/files/2_0b83f8a4-e54b-4641-a1b4-2cc3e2f168c3.jpg?v=1768818017&width=1080",
+    "badge": "Sale",
+    "rating": 4.9,
+    "reviews": 18,
+    "isNew": false,
+    "isBestSeller": false,
+    "colors": [
+      "Pink"
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "2XL",
+      "3XL",
+      "4XL",
+      "5XL"
+    ],
+    "inStock": true,
+    "productUrl": "https://www.aachho.com/collections/womens-wear/products/mishika-pink-bandhani-silk-suit-set",
+    "ratingSource": "Aachho product page",
+    "reviewsSource": "Aachho product page"
+  },
+  {
+    "id": 276,
+    "name": "Tasha Purple Embroidered Chanderi Suit Set",
+    "slug": "tasha-purple-embroidered-chanderi-suit-set-276",
+    "category": "women",
+    "subcategory": "suit-sets",
+    "type": "clothing",
+    "price": 3343,
+    "originalPrice": 6686,
+    "currency": "INR",
+    "image": "https://www.aachho.com/cdn/shop/files/1_6579a3c0-3017-4a81-b5c5-e00c142a1d13.jpg?v=1768892752&width=1080",
+    "badge": "Sale",
+    "rating": 5.0,
+    "reviews": 23,
+    "isNew": false,
+    "isBestSeller": false,
+    "colors": [
+      "Purple"
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "2XL",
+      "3XL",
+      "4XL",
+      "5XL"
+    ],
+    "inStock": true,
+    "productUrl": "https://www.aachho.com/collections/womens-wear/products/tasha-purple-embroidered-chanderi-suit-set",
+    "ratingSource": "Aachho product page",
+    "reviewsSource": "Aachho product page"
+  }
+,
+  {
+    "id": 277,
+    "name": "Amber Kolhapuri",
+    "slug": "amber-kolhapuri-277",
+    "category": "footwear",
+    "subcategory": "kolhapuri-sandals",
+    "type": "footwear",
+    "price": 1550,
+    "originalPrice": 1550,
+    "currency": "INR",
+    "image": "https://juttix.in/cdn/shop/files/kolhapuri-sandals-with-juttix-branding_625e174b-a031-476c-aff1-8ec6719e3133.png?v=1769193808&width=1080",
+    "badge": "Traditional",
+    "rating": 4.6,
+    "reviews": 32,
+    "isNew": false,
+    "isBestSeller": false,
+    "colors": [
+      "Yellow"
+    ],
+    "sizes": [
+      "35",
+      "36",
+      "37",
+      "38",
+      "39",
+      "40",
+      "41",
+      "42"
+    ],
+    "inStock": true,
+    "productUrl": "https://juttix.in/products/yellow-kolhapuri",
+    "ratingSource": "demo",
+    "reviewsSource": "demo"
+  },
+  {
+    "id": 278,
+    "name": "Boho Chic Sandals",
+    "slug": "boho-chic-sandals-278",
+    "category": "footwear",
+    "subcategory": "sandals",
+    "type": "footwear",
+    "price": 725,
+    "originalPrice": 1435,
+    "currency": "INR",
+    "image": "https://juttix.in/cdn/shop/files/IMG_8121.jpg?v=1765985527&width=1080",
+    "badge": "Sale",
+    "rating": 4.7,
+    "reviews": 18,
+    "isNew": false,
+    "isBestSeller": false,
+    "colors": [
+      "Black"
+    ],
+    "sizes": [
+      "36",
+      "37",
+      "38",
+      "39",
+      "40",
+      "41"
+    ],
+    "inStock": true,
+    "productUrl": "https://juttix.in/products/boho-chic-sandals",
+    "ratingSource": "demo",
+    "reviewsSource": "demo"
+  },
+  {
+    "id": 279,
+    "name": "Brown Babe Sandals",
+    "slug": "brown-babe-sandals-279",
+    "category": "footwear",
+    "subcategory": "sandals",
+    "type": "footwear",
+    "price": 1275,
+    "originalPrice": 1475,
+    "currency": "INR",
+    "image": "https://juttix.in/cdn/shop/files/IMG-20240813-WA0048.jpg?v=1731286352&width=1080",
+    "badge": "Sale",
+    "rating": 4.5,
+    "reviews": 24,
+    "isNew": false,
+    "isBestSeller": false,
+    "colors": [
+      "Tan"
+    ],
+    "sizes": [
+      "36",
+      "37",
+      "38",
+      "39",
+      "40",
+      "41"
+    ],
+    "inStock": true,
+    "productUrl": "https://juttix.in/products/brown-babe-sandals",
+    "ratingSource": "demo",
+    "reviewsSource": "demo"
+  },
+  {
+    "id": 280,
+    "name": "Caramel Kolhapuris",
+    "slug": "caramel-kolhapuris-280",
+    "category": "footwear",
+    "subcategory": "kolhapuri-sandals",
+    "type": "footwear",
+    "price": 965,
+    "originalPrice": 1275,
+    "currency": "INR",
+    "image": "https://juttix.in/cdn/shop/files/WhatsAppImage2024-11-10at11.14.12_3d97b7ac.jpg?v=1731291273&width=1080",
+    "badge": "Sale",
+    "rating": 4.8,
+    "reviews": 41,
+    "isNew": false,
+    "isBestSeller": false,
+    "colors": [
+      "Caramel"
+    ],
+    "sizes": [
+      "35",
+      "36",
+      "37",
+      "38",
+      "39",
+      "40",
+      "41",
+      "42"
+    ],
+    "inStock": true,
+    "productUrl": "https://juttix.in/products/caramel-kolhapuris",
+    "ratingSource": "demo",
+    "reviewsSource": "demo"
+  },
+  {
+    "id": 281,
+    "name": "Gulaal Kolhapuris",
+    "slug": "gulaal-kolhapuris-281",
+    "category": "footwear",
+    "subcategory": "kolhapuri-sandals",
+    "type": "footwear",
+    "price": 1550,
+    "originalPrice": 1550,
+    "currency": "INR",
+    "image": "https://juttix.in/cdn/shop/files/juttix-branded-kolhapuri-footwear-bottom-right_59c9eac7-d6a4-4eb3-bdf2-61a1c16e804a.png?v=1769193297&width=1080",
+    "badge": "Traditional",
+    "rating": 4.6,
+    "reviews": 27,
+    "isNew": false,
+    "isBestSeller": false,
+    "colors": [
+      "Maroon"
+    ],
+    "sizes": [
+      "35",
+      "36",
+      "37",
+      "38",
+      "39",
+      "40",
+      "41",
+      "42"
+    ],
+    "inStock": true,
+    "productUrl": "https://juttix.in/products/gulaal-kolhapuris",
+    "ratingSource": "demo",
+    "reviewsSource": "demo"
+  },
+  {
+    "id": 282,
+    "name": "Iha Kolhapuris",
+    "slug": "iha-kolhapuris-282",
+    "category": "footwear",
+    "subcategory": "kolhapuri-sandals",
+    "type": "footwear",
+    "price": 1275,
+    "originalPrice": 1275,
+    "currency": "INR",
+    "image": "https://juttix.in/cdn/shop/files/IMG_8180.jpg?v=1765987721&width=1080",
+    "badge": "Traditional",
+    "rating": 4.5,
+    "reviews": 16,
+    "isNew": false,
+    "isBestSeller": false,
+    "colors": [
+      "Brown"
+    ],
+    "sizes": [
+      "35",
+      "36",
+      "37",
+      "38",
+      "39",
+      "40",
+      "41",
+      "42"
+    ],
+    "inStock": true,
+    "productUrl": "https://juttix.in/products/iha-kolhapuris",
+    "ratingSource": "demo",
+    "reviewsSource": "demo"
+  },
+  {
+    "id": 283,
+    "name": "Laila Sandals",
+    "slug": "laila-sandals-283",
+    "category": "footwear",
+    "subcategory": "sandals",
+    "type": "footwear",
+    "price": 885,
+    "originalPrice": 1275,
+    "currency": "INR",
+    "image": "https://juttix.in/cdn/shop/files/IMG_0583.jpg?v=1731252368&width=1080",
+    "badge": "Sale",
+    "rating": 4.7,
+    "reviews": 22,
+    "isNew": false,
+    "isBestSeller": false,
+    "colors": [
+      "Beige"
+    ],
+    "sizes": [
+      "36",
+      "37",
+      "38",
+      "39",
+      "40",
+      "41"
+    ],
+    "inStock": true,
+    "productUrl": "https://juttix.in/products/liala-sandals",
+    "ratingSource": "demo",
+    "reviewsSource": "demo"
+  },
+  {
+    "id": 284,
+    "name": "Maaya Kolhapuris",
+    "slug": "maaya-kolhapuris-284",
+    "category": "footwear",
+    "subcategory": "kolhapuri-sandals",
+    "type": "footwear",
+    "price": 1550,
+    "originalPrice": 1550,
+    "currency": "INR",
+    "image": "https://juttix.in/cdn/shop/files/8EDBF4EA-0078-4C44-A904-9E1CBF8DCE24.jpg?v=1765987339&width=1080",
+    "badge": "Traditional",
+    "rating": 4.8,
+    "reviews": 35,
+    "isNew": false,
+    "isBestSeller": false,
+    "colors": [
+      "Silver and Navy"
+    ],
+    "sizes": [
+      "35",
+      "36",
+      "37",
+      "38",
+      "39",
+      "40",
+      "41",
+      "42"
+    ],
+    "inStock": true,
+    "productUrl": "https://juttix.in/products/maaya-kolhapuris",
+    "ratingSource": "demo",
+    "reviewsSource": "demo"
+  }
+,
+  {
+    "id": 285,
+    "name": "Gold-Plated Jhumka Earrings",
+    "slug": "gold-plated-jhumka-earrings",
+    "category": "accessories",
+    "subcategory": "earrings",
+    "type": "accessory",
+    "price": 499,
+    "originalPrice": 999,
+    "currency": "INR",
+    "image": "https://images.unsplash.com/photo-1630019852942-f89202989a59?auto=format&fit=crop&w=600&q=80&item=285",
+    "badge": "Regular",
+    "rating": 4.4,
+    "reviews": 247,
+    "isNew": false,
+    "isBestSeller": false,
+    "colors": [
+      "Gold"
+    ],
+    "sizes": [
+      "One Size"
+    ],
+    "inStock": true
+  },
+  {
+    "id": 286,
+    "name": "Pearl Drop Earrings",
+    "slug": "pearl-drop-earrings",
+    "category": "accessories",
+    "subcategory": "earrings",
+    "type": "accessory",
+    "price": 399,
+    "originalPrice": 799,
+    "currency": "INR",
+    "image": "https://images.unsplash.com/photo-1617038220319-276d3cfab638?auto=format&fit=crop&w=600&q=80&item=286",
+    "badge": "Regular",
+    "rating": 4.5,
+    "reviews": 43,
+    "isNew": false,
+    "isBestSeller": false,
+    "colors": [
+      "Pearl",
+      "Gold"
+    ],
+    "sizes": [
+      "One Size"
+    ],
+    "inStock": true
+  },
+  {
+    "id": 287,
+    "name": "Kundan Chandbali Earrings",
+    "slug": "kundan-chandbali-earrings",
+    "category": "accessories",
+    "subcategory": "earrings",
+    "type": "accessory",
+    "price": 649,
+    "originalPrice": 1299,
+    "currency": "INR",
+    "image": "https://images.unsplash.com/photo-1535632066927-ab7c9ab60908?auto=format&fit=crop&w=600&q=80&item=287",
+    "badge": "Regular",
+    "rating": 4.3,
+    "reviews": 24,
+    "isNew": false,
+    "isBestSeller": false,
+    "colors": [
+      "Gold"
+    ],
+    "sizes": [
+      "One Size"
+    ],
+    "inStock": true
+  },
+  {
+    "id": 288,
+    "name": "Oxidised Silver Tribal Earrings",
+    "slug": "oxidised-silver-tribal-earrings",
+    "category": "accessories",
+    "subcategory": "earrings",
+    "type": "accessory",
+    "price": 299,
+    "originalPrice": 599,
+    "currency": "INR",
+    "image": "https://images.unsplash.com/photo-1635767798638-3665a6f6f5b2?auto=format&fit=crop&w=600&q=80&item=288",
+    "badge": "Regular",
+    "rating": 3.5,
+    "reviews": 34,
+    "isNew": false,
+    "isBestSeller": false,
+    "colors": [
+      "Silver"
+    ],
+    "sizes": [
+      "One Size"
+    ],
+    "inStock": true
+  },
+  {
+    "id": 289,
+    "name": "Temple Lakshmi Earrings",
+    "slug": "temple-lakshmi-earrings",
+    "category": "accessories",
+    "subcategory": "earrings",
+    "type": "accessory",
+    "price": 599,
+    "originalPrice": 1199,
+    "currency": "INR",
+    "image": "https://images.unsplash.com/photo-1611652022419-a9419f74343d?auto=format&fit=crop&w=600&q=80&item=289",
+    "badge": "Regular",
+    "rating": 4.7,
+    "reviews": 30,
+    "isNew": false,
+    "isBestSeller": false,
+    "colors": [
+      "Gold"
+    ],
+    "sizes": [
+      "One Size"
+    ],
+    "inStock": true
+  },
+  {
+    "id": 290,
+    "name": "Meenakari Floral Stud Earrings",
+    "slug": "meenakari-floral-stud-earrings",
+    "category": "accessories",
+    "subcategory": "earrings",
+    "type": "accessory",
+    "price": 349,
+    "originalPrice": 699,
+    "currency": "INR",
+    "image": "https://images.unsplash.com/photo-1617038260897-41a1f14a8ca0?auto=format&fit=crop&w=600&q=80&item=290",
+    "badge": "Regular",
+    "rating": 2.5,
+    "reviews": 10,
+    "isNew": false,
+    "isBestSeller": false,
+    "colors": [
+      "Multicolor"
+    ],
+    "sizes": [
+      "One Size"
+    ],
+    "inStock": true
+  },
+  {
+    "id": 291,
+    "name": "Rose Gold Hoop Earrings",
+    "slug": "rose-gold-hoop-earrings",
+    "category": "accessories",
+    "subcategory": "earrings",
+    "type": "accessory",
+    "price": 279,
+    "originalPrice": 559,
+    "currency": "INR",
+    "image": "https://images.unsplash.com/photo-1611591437281-460bfbe1220a?auto=format&fit=crop&w=600&q=80&item=291",
+    "badge": "Regular",
+    "rating": 4.0,
+    "reviews": 30,
+    "isNew": false,
+    "isBestSeller": false,
+    "colors": [
+      "Rose Gold"
+    ],
+    "sizes": [
+      "One Size"
+    ],
+    "inStock": true
+  },
+  {
+    "id": 292,
+    "name": "Pearl Beaded Festive Earrings",
+    "slug": "pearl-beaded-festive-earrings",
+    "category": "accessories",
+    "subcategory": "earrings",
+    "type": "accessory",
+    "price": 449,
+    "originalPrice": 899,
+    "currency": "INR",
+    "image": "https://images.unsplash.com/photo-1599643478518-a784e5dc4c8f?auto=format&fit=crop&w=600&q=80&item=292",
+    "badge": "Regular",
+    "rating": 3.6,
+    "reviews": 48,
+    "isNew": false,
+    "isBestSeller": false,
+    "colors": [
+      "White",
+      "Gold"
+    ],
+    "sizes": [
+      "One Size"
+    ],
+    "inStock": true
+  },
+  {
+    "id": 293,
+    "name": "Antique Gold Necklace Set",
+    "slug": "antique-gold-necklace-set",
+    "category": "accessories",
+    "subcategory": "necklaces",
+    "type": "accessory",
+    "price": 1199,
+    "originalPrice": 2399,
+    "currency": "INR",
+    "image": "https://images.unsplash.com/photo-1599643477877-530eb83abc8e?auto=format&fit=crop&w=600&q=80&item=293",
+    "badge": "Regular",
+    "rating": 4.3,
+    "reviews": 54,
+    "isNew": false,
+    "isBestSeller": false,
+    "colors": [
+      "Gold"
+    ],
+    "sizes": [
+      "One Size"
+    ],
+    "inStock": true
+  },
+  {
+    "id": 294,
+    "name": "Kundan Choker Necklace",
+    "slug": "kundan-choker-necklace",
+    "category": "accessories",
+    "subcategory": "necklaces",
+    "type": "accessory",
+    "price": 899,
+    "originalPrice": 1799,
+    "currency": "INR",
+    "image": "https://images.unsplash.com/photo-1548036328-c9fa89d128fa?auto=format&fit=crop&w=600&q=80&item=294",
+    "badge": "Regular",
+    "rating": 4.5,
+    "reviews": 65,
+    "isNew": false,
+    "isBestSeller": false,
+    "colors": [
+      "Gold",
+      "Green"
+    ],
+    "sizes": [
+      "One Size"
+    ],
+    "inStock": true
+  },
+  {
+    "id": 295,
+    "name": "Pearl Layered Necklace",
+    "slug": "pearl-layered-necklace",
+    "category": "accessories",
+    "subcategory": "necklaces",
+    "type": "accessory",
+    "price": 699,
+    "originalPrice": 1399,
+    "currency": "INR",
+    "image": "https://images.unsplash.com/photo-1584917865442-de89df76afd3?auto=format&fit=crop&w=600&q=80&item=295",
+    "badge": "Regular",
+    "rating": 3.6,
+    "reviews": 28,
+    "isNew": false,
+    "isBestSeller": false,
+    "colors": [
+      "Pearl"
+    ],
+    "sizes": [
+      "One Size"
+    ],
+    "inStock": true
+  },
+  {
+    "id": 296,
+    "name": "Oxidised Silver Pendant Chain",
+    "slug": "oxidised-silver-pendant-chain",
+    "category": "accessories",
+    "subcategory": "necklaces",
+    "type": "accessory",
+    "price": 399,
+    "originalPrice": 799,
+    "currency": "INR",
+    "image": "https://images.unsplash.com/photo-1566150905458-1bf1fc113f0d?auto=format&fit=crop&w=600&q=80&item=296",
+    "badge": "Regular",
+    "rating": 3.6,
+    "reviews": 35,
+    "isNew": false,
+    "isBestSeller": false,
+    "colors": [
+      "Silver"
+    ],
+    "sizes": [
+      "One Size"
+    ],
+    "inStock": true
+  },
+  {
+    "id": 297,
+    "name": "Temple Coin Necklace",
+    "slug": "temple-coin-necklace",
+    "category": "accessories",
+    "subcategory": "necklaces",
+    "type": "accessory",
+    "price": 999,
+    "originalPrice": 1999,
+    "currency": "INR",
+    "image": "https://images.unsplash.com/photo-1627123424574-724758594e93?auto=format&fit=crop&w=600&q=80&item=297",
+    "badge": "Regular",
+    "rating": 4.6,
+    "reviews": 65,
+    "isNew": false,
+    "isBestSeller": false,
+    "colors": [
+      "Gold"
+    ],
+    "sizes": [
+      "One Size"
+    ],
+    "inStock": true
+  },
+  {
+    "id": 298,
+    "name": "Minimal Gold Pendant Chain",
+    "slug": "minimal-gold-pendant-chain",
+    "category": "accessories",
+    "subcategory": "necklaces",
+    "type": "accessory",
+    "price": 299,
+    "originalPrice": 599,
+    "currency": "INR",
+    "image": "https://images.unsplash.com/photo-1553062407-98eeb64c6a62?auto=format&fit=crop&w=600&q=80&item=298",
+    "badge": "Regular",
+    "rating": 4.6,
+    "reviews": 45,
+    "isNew": false,
+    "isBestSeller": false,
+    "colors": [
+      "Gold"
+    ],
+    "sizes": [
+      "One Size"
+    ],
+    "inStock": true
+  },
+  {
+    "id": 299,
+    "name": "Traditional Red Green Bangle Set",
+    "slug": "traditional-red-green-bangle-set",
+    "category": "accessories",
+    "subcategory": "bangles",
+    "type": "accessory",
+    "price": 499,
+    "originalPrice": 999,
+    "currency": "INR",
+    "image": "https://images.unsplash.com/photo-1511499767150-a48a237f0083?auto=format&fit=crop&w=600&q=80&item=299",
+    "badge": "Regular",
+    "rating": 5.0,
+    "reviews": 54,
+    "isNew": false,
+    "isBestSeller": false,
+    "colors": [
+      "Red",
+      "Green"
+    ],
+    "sizes": [
+      "2.4",
+      "2.6",
+      "2.8"
+    ],
+    "inStock": true
+  },
+  {
+    "id": 300,
+    "name": "Kundan Stone Kada Bracelet",
+    "slug": "kundan-stone-kada-bracelet",
+    "category": "accessories",
+    "subcategory": "bracelets",
+    "type": "accessory",
+    "price": 549,
+    "originalPrice": 1099,
+    "currency": "INR",
+    "image": "https://images.unsplash.com/photo-1598033129183-c4f50c736f10?auto=format&fit=crop&w=600&q=80&item=300",
+    "badge": "Regular",
+    "rating": 3.6,
+    "reviews": 36,
+    "isNew": false,
+    "isBestSeller": false,
+    "colors": [
+      "Gold"
+    ],
+    "sizes": [
+      "Free Size"
+    ],
+    "inStock": true
+  },
+  {
+    "id": 301,
+    "name": "Pearl Charm Bracelet",
+    "slug": "pearl-charm-bracelet",
+    "category": "accessories",
+    "subcategory": "bracelets",
+    "type": "accessory",
+    "price": 349,
+    "originalPrice": 699,
+    "currency": "INR",
+    "image": "https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=600&q=80&item=301",
+    "badge": "Regular",
+    "rating": 3.5,
+    "reviews": 26,
+    "isNew": false,
+    "isBestSeller": false,
+    "colors": [
+      "Pearl"
+    ],
+    "sizes": [
+      "Free Size"
+    ],
+    "inStock": true
+  },
+  {
+    "id": 302,
+    "name": "Oxidised Silver Cuff Bracelet",
+    "slug": "oxidised-silver-cuff-bracelet",
+    "category": "accessories",
+    "subcategory": "bracelets",
+    "type": "accessory",
+    "price": 299,
+    "originalPrice": 599,
+    "currency": "INR",
+    "image": "https://images.unsplash.com/photo-1524592094714-0f0654e20314?auto=format&fit=crop&w=600&q=80&item=302",
+    "badge": "Regular",
+    "rating": 2.6,
+    "reviews": 46,
+    "isNew": false,
+    "isBestSeller": false,
+    "colors": [
+      "Silver"
+    ],
+    "sizes": [
+      "Free Size"
+    ],
+    "inStock": true
+  },
+  {
+    "id": 303,
+    "name": "Adjustable Gold Statement Ring",
+    "slug": "adjustable-gold-statement-ring",
+    "category": "accessories",
+    "subcategory": "rings",
+    "type": "accessory",
+    "price": 249,
+    "originalPrice": 499,
+    "currency": "INR",
+    "image": "https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?auto=format&fit=crop&w=600&q=80&item=303",
+    "badge": "Regular",
+    "rating": 4.6,
+    "reviews": 46,
+    "isNew": false,
+    "isBestSeller": false,
+    "colors": [
+      "Gold"
+    ],
+    "sizes": [
+      "Adjustable"
+    ],
+    "inStock": true
+  },
+  {
+    "id": 285,
+    "name": "Gold-Plated Jhumka Earrings",
+    "slug": "gold-plated-jhumka-earrings",
+    "category": "accessories",
+    "subcategory": "earrings",
+    "type": "accessory",
+    "price": 499,
+    "originalPrice": 999,
+    "currency": "INR",
+    "image": "https://images.unsplash.com/photo-1630019852942-f89202989a59?auto=format&fit=crop&w=600&q=80&item=285",
+    "badge": "Regular",
+    "rating": 4.4,
+    "reviews": 247,
+    "isNew": false,
+    "isBestSeller": false,
+    "colors": [
+      "Gold"
+    ],
+    "sizes": [
+      "One Size"
+    ],
+    "inStock": true
+  },
+  {
+    "id": 286,
+    "name": "Pearl Drop Earrings",
+    "slug": "pearl-drop-earrings",
+    "category": "accessories",
+    "subcategory": "earrings",
+    "type": "accessory",
+    "price": 399,
+    "originalPrice": 799,
+    "currency": "INR",
+    "image": "https://images.unsplash.com/photo-1617038220319-276d3cfab638?auto=format&fit=crop&w=600&q=80&item=286",
+    "badge": "Regular",
+    "rating": 4.5,
+    "reviews": 961,
+    "isNew": false,
+    "isBestSeller": false,
+    "colors": [
+      "Pearl",
+      "Gold"
+    ],
+    "sizes": [
+      "One Size"
+    ],
+    "inStock": true
+  },
+  {
+    "id": 287,
+    "name": "Kundan Chandbali Earrings",
+    "slug": "kundan-chandbali-earrings",
+    "category": "accessories",
+    "subcategory": "earrings",
+    "type": "accessory",
+    "price": 649,
+    "originalPrice": 1299,
+    "currency": "INR",
+    "image": "https://images.unsplash.com/photo-1535632066927-ab7c9ab60908?auto=format&fit=crop&w=600&q=80&item=287",
+    "badge": "Regular",
+    "rating": 4.3,
+    "reviews": 252,
+    "isNew": false,
+    "isBestSeller": false,
+    "colors": [
+      "Gold"
+    ],
+    "sizes": [
+      "One Size"
+    ],
+    "inStock": true
+  },
+  {
+    "id": 288,
+    "name": "Oxidised Silver Tribal Earrings",
+    "slug": "oxidised-silver-tribal-earrings",
+    "category": "accessories",
+    "subcategory": "earrings",
+    "type": "accessory",
+    "price": 299,
+    "originalPrice": 599,
+    "currency": "INR",
+    "image": "https://images.unsplash.com/photo-1635767798638-3665a6f6f5b2?auto=format&fit=crop&w=600&q=80&item=288",
+    "badge": "Regular",
+    "rating": 4.6,
+    "reviews": 1615,
+    "isNew": false,
+    "isBestSeller": false,
+    "colors": [
+      "Silver"
+    ],
+    "sizes": [
+      "One Size"
+    ],
+    "inStock": true
+  },
+  {
+    "id": 289,
+    "name": "Temple Lakshmi Earrings",
+    "slug": "temple-lakshmi-earrings",
+    "category": "accessories",
+    "subcategory": "earrings",
+    "type": "accessory",
+    "price": 599,
+    "originalPrice": 1199,
+    "currency": "INR",
+    "image": "https://images.unsplash.com/photo-1611652022419-a9419f74343d?auto=format&fit=crop&w=600&q=80&item=289",
+    "badge": "Regular",
+    "rating": 3.9,
+    "reviews": 47,
+    "isNew": false,
+    "isBestSeller": false,
+    "colors": [
+      "Gold"
+    ],
+    "sizes": [
+      "One Size"
+    ],
+    "inStock": true
+  },
+  {
+    "id": 290,
+    "name": "Meenakari Floral Stud Earrings",
+    "slug": "meenakari-floral-stud-earrings",
+    "category": "accessories",
+    "subcategory": "earrings",
+    "type": "accessory",
+    "price": 349,
+    "originalPrice": 699,
+    "currency": "INR",
+    "image": "https://images.unsplash.com/photo-1617038260897-41a1f14a8ca0?auto=format&fit=crop&w=600&q=80&item=290",
+    "badge": "Regular",
+    "rating": 4.5,
+    "reviews": 817,
+    "isNew": false,
+    "isBestSeller": false,
+    "colors": [
+      "Multicolor"
+    ],
+    "sizes": [
+      "One Size"
+    ],
+    "inStock": true
+  },
+  {
+    "id": 291,
+    "name": "Rose Gold Hoop Earrings",
+    "slug": "rose-gold-hoop-earrings",
+    "category": "accessories",
+    "subcategory": "earrings",
+    "type": "accessory",
+    "price": 279,
+    "originalPrice": 559,
+    "currency": "INR",
+    "image": "https://images.unsplash.com/photo-1611591437281-460bfbe1220a?auto=format&fit=crop&w=600&q=80&item=291",
+    "badge": "Regular",
+    "rating": 4.2,
+    "reviews": 1141,
+    "isNew": false,
+    "isBestSeller": false,
+    "colors": [
+      "Rose Gold"
+    ],
+    "sizes": [
+      "One Size"
+    ],
+    "inStock": true
+  },
+  {
+    "id": 292,
+    "name": "Pearl Beaded Festive Earrings",
+    "slug": "pearl-beaded-festive-earrings",
+    "category": "accessories",
+    "subcategory": "earrings",
+    "type": "accessory",
+    "price": 449,
+    "originalPrice": 899,
+    "currency": "INR",
+    "image": "https://images.unsplash.com/photo-1599643478518-a784e5dc4c8f?auto=format&fit=crop&w=600&q=80&item=292",
+    "badge": "Regular",
+    "rating": 4.8,
+    "reviews": 134,
+    "isNew": false,
+    "isBestSeller": false,
+    "colors": [
+      "White",
+      "Gold"
+    ],
+    "sizes": [
+      "One Size"
+    ],
+    "inStock": true
+  },
+  {
+    "id": 293,
+    "name": "Antique Gold Necklace Set",
+    "slug": "antique-gold-necklace-set",
+    "category": "accessories",
+    "subcategory": "necklaces",
+    "type": "accessory",
+    "price": 1199,
+    "originalPrice": 2399,
+    "currency": "INR",
+    "image": "https://images.unsplash.com/photo-1599643477877-530eb83abc8e?auto=format&fit=crop&w=600&q=80&item=293",
+    "badge": "Regular",
+    "rating": 4.1,
+    "reviews": 752,
+    "isNew": false,
+    "isBestSeller": false,
+    "colors": [
+      "Gold"
+    ],
+    "sizes": [
+      "One Size"
+    ],
+    "inStock": true
+  },
+  {
+    "id": 294,
+    "name": "Kundan Choker Necklace",
+    "slug": "kundan-choker-necklace",
+    "category": "accessories",
+    "subcategory": "necklaces",
+    "type": "accessory",
+    "price": 899,
+    "originalPrice": 1799,
+    "currency": "INR",
+    "image": "https://images.unsplash.com/photo-1548036328-c9fa89d128fa?auto=format&fit=crop&w=600&q=80&item=294",
+    "badge": "Regular",
+    "rating": 3.9,
+    "reviews": 1833,
+    "isNew": false,
+    "isBestSeller": false,
+    "colors": [
+      "Gold",
+      "Green"
+    ],
+    "sizes": [
+      "One Size"
+    ],
+    "inStock": true
+  },
+  {
+    "id": 295,
+    "name": "Pearl Layered Necklace",
+    "slug": "pearl-layered-necklace",
+    "category": "accessories",
+    "subcategory": "necklaces",
+    "type": "accessory",
+    "price": 699,
+    "originalPrice": 1399,
+    "currency": "INR",
+    "image": "https://images.unsplash.com/photo-1584917865442-de89df76afd3?auto=format&fit=crop&w=600&q=80&item=295",
+    "badge": "Regular",
+    "rating": 4.3,
+    "reviews": 1006,
+    "isNew": false,
+    "isBestSeller": false,
+    "colors": [
+      "Pearl"
+    ],
+    "sizes": [
+      "One Size"
+    ],
+    "inStock": true
+  },
+  {
+    "id": 296,
+    "name": "Oxidised Silver Pendant Chain",
+    "slug": "oxidised-silver-pendant-chain",
+    "category": "accessories",
+    "subcategory": "necklaces",
+    "type": "accessory",
+    "price": 399,
+    "originalPrice": 799,
+    "currency": "INR",
+    "image": "https://images.unsplash.com/photo-1566150905458-1bf1fc113f0d?auto=format&fit=crop&w=600&q=80&item=296",
+    "badge": "Regular",
+    "rating": 4.1,
+    "reviews": 1486,
+    "isNew": false,
+    "isBestSeller": false,
+    "colors": [
+      "Silver"
+    ],
+    "sizes": [
+      "One Size"
+    ],
+    "inStock": true
+  },
+  {
+    "id": 297,
+    "name": "Temple Coin Necklace",
+    "slug": "temple-coin-necklace",
+    "category": "accessories",
+    "subcategory": "necklaces",
+    "type": "accessory",
+    "price": 999,
+    "originalPrice": 1999,
+    "currency": "INR",
+    "image": "https://images.unsplash.com/photo-1627123424574-724758594e93?auto=format&fit=crop&w=600&q=80&item=297",
+    "badge": "Regular",
+    "rating": 4.5,
+    "reviews": 112,
+    "isNew": false,
+    "isBestSeller": false,
+    "colors": [
+      "Gold"
+    ],
+    "sizes": [
+      "One Size"
+    ],
+    "inStock": true
+  },
+  {
+    "id": 298,
+    "name": "Minimal Gold Pendant Chain",
+    "slug": "minimal-gold-pendant-chain",
+    "category": "accessories",
+    "subcategory": "necklaces",
+    "type": "accessory",
+    "price": 299,
+    "originalPrice": 599,
+    "currency": "INR",
+    "image": "https://images.unsplash.com/photo-1553062407-98eeb64c6a62?auto=format&fit=crop&w=600&q=80&item=298",
+    "badge": "Regular",
+    "rating": 4.4,
+    "reviews": 482,
+    "isNew": false,
+    "isBestSeller": false,
+    "colors": [
+      "Gold"
+    ],
+    "sizes": [
+      "One Size"
+    ],
+    "inStock": true
+  },
+  {
+    "id": 299,
+    "name": "Traditional Red Green Bangle Set",
+    "slug": "traditional-red-green-bangle-set",
+    "category": "accessories",
+    "subcategory": "bangles",
+    "type": "accessory",
+    "price": 499,
+    "originalPrice": 999,
+    "currency": "INR",
+    "image": "https://images.unsplash.com/photo-1511499767150-a48a237f0083?auto=format&fit=crop&w=600&q=80&item=299",
+    "badge": "Regular",
+    "rating": 4.8,
+    "reviews": 860,
+    "isNew": false,
+    "isBestSeller": false,
+    "colors": [
+      "Red",
+      "Green"
+    ],
+    "sizes": [
+      "2.4",
+      "2.6",
+      "2.8"
+    ],
+    "inStock": true
+  },
+  {
+    "id": 300,
+    "name": "Kundan Stone Kada Bracelet",
+    "slug": "kundan-stone-kada-bracelet",
+    "category": "accessories",
+    "subcategory": "bracelets",
+    "type": "accessory",
+    "price": 549,
+    "originalPrice": 1099,
+    "currency": "INR",
+    "image": "https://images.unsplash.com/photo-1598033129183-c4f50c736f10?auto=format&fit=crop&w=600&q=80&item=300",
+    "badge": "Regular",
+    "rating": 4.3,
+    "reviews": 1274,
+    "isNew": false,
+    "isBestSeller": false,
+    "colors": [
+      "Gold"
+    ],
+    "sizes": [
+      "Free Size"
+    ],
+    "inStock": true
+  },
+  {
+    "id": 301,
+    "name": "Pearl Charm Bracelet",
+    "slug": "pearl-charm-bracelet",
+    "category": "accessories",
+    "subcategory": "bracelets",
+    "type": "accessory",
+    "price": 349,
+    "originalPrice": 699,
+    "currency": "INR",
+    "image": "https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=600&q=80&item=301",
+    "badge": "Regular",
+    "rating": 4.2,
+    "reviews": 1632,
+    "isNew": false,
+    "isBestSeller": false,
+    "colors": [
+      "Pearl"
+    ],
+    "sizes": [
+      "Free Size"
+    ],
+    "inStock": true
+  },
+  {
+    "id": 302,
+    "name": "Oxidised Silver Cuff Bracelet",
+    "slug": "oxidised-silver-cuff-bracelet",
+    "category": "accessories",
+    "subcategory": "bracelets",
+    "type": "accessory",
+    "price": 299,
+    "originalPrice": 599,
+    "currency": "INR",
+    "image": "https://images.unsplash.com/photo-1524592094714-0f0654e20314?auto=format&fit=crop&w=600&q=80&item=302",
+    "badge": "Regular",
+    "rating": 3.9,
+    "reviews": 698,
+    "isNew": false,
+    "isBestSeller": false,
+    "colors": [
+      "Silver"
+    ],
+    "sizes": [
+      "Free Size"
+    ],
+    "inStock": true
+  },
+  {
+    "id": 303,
+    "name": "Adjustable Gold Statement Ring",
+    "slug": "adjustable-gold-statement-ring",
+    "category": "accessories",
+    "subcategory": "rings",
+    "type": "accessory",
+    "price": 249,
+    "originalPrice": 499,
+    "currency": "INR",
+    "image": "https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?auto=format&fit=crop&w=600&q=80&item=303",
+    "badge": "Regular",
+    "rating": 4.8,
+    "reviews": 475,
+    "isNew": false,
+    "isBestSeller": false,
+    "colors": [
+      "Gold"
+    ],
+    "sizes": [
+      "Adjustable"
+    ],
+    "inStock": true
+  },
+  {
+    "id": 304,
+    "name": "Kundan Cocktail Ring",
+    "slug": "kundan-cocktail-ring",
+    "category": "accessories",
+    "subcategory": "rings",
+    "type": "accessory",
+    "price": 399,
+    "originalPrice": 799,
+    "currency": "INR",
+    "image": "https://images.unsplash.com/photo-1543163521-1bf539c55dd2?auto=format&fit=crop&w=600&q=80&item=304",
+    "badge": "Regular",
+    "rating": 4.0,
+    "reviews": 78,
+    "isNew": false,
+    "isBestSeller": false,
+    "colors": [
+      "Gold",
+      "Green"
+    ],
+    "sizes": [
+      "Adjustable"
+    ],
+    "inStock": true
+  },
+  {
+    "id": 305,
+    "name": "Silver-Plated Payal Anklet Pair",
+    "slug": "silver-plated-payal-anklet-pair",
+    "category": "accessories",
+    "subcategory": "anklets",
+    "type": "accessory",
+    "price": 449,
+    "originalPrice": 899,
+    "currency": "INR",
+    "image": "https://images.unsplash.com/photo-1562273138-f46be4ebdf33?auto=format&fit=crop&w=600&q=80&item=305",
+    "badge": "Regular",
+    "rating": 4.0,
+    "reviews": 1776,
+    "isNew": false,
+    "isBestSeller": false,
+    "colors": [
+      "Silver"
+    ],
+    "sizes": [
+      "Free Size"
+    ],
+    "inStock": true
+  },
+  {
+    "id": 306,
+    "name": "Beaded Bridal Maang Tikka",
+    "slug": "beaded-bridal-maang-tikka",
+    "category": "accessories",
+    "subcategory": "hair-accessories",
+    "type": "accessory",
+    "price": 599,
+    "originalPrice": 1199,
+    "currency": "INR",
+    "image": "https://images.unsplash.com/photo-1515347619252-60a4bf4fff4f?auto=format&fit=crop&w=600&q=80&item=306",
+    "badge": "Regular",
+    "rating": 4.2,
+    "reviews": 1817,
+    "isNew": false,
+    "isBestSeller": false,
+    "colors": [
+      "Gold"
+    ],
+    "sizes": [
+      "One Size"
+    ],
+    "inStock": true
+  },
+  {
+    "id": 307,
+    "name": "Floral Embroidered Potli Bag",
+    "slug": "floral-embroidered-potli-bag",
+    "category": "accessories",
+    "subcategory": "handbags",
+    "type": "accessory",
+    "price": 799,
+    "originalPrice": 1599,
+    "currency": "INR",
+    "image": "https://images.unsplash.com/photo-1531310197839-ccf54634509e?auto=format&fit=crop&w=600&q=80&item=307",
+    "badge": "Regular",
+    "rating": 4.2,
+    "reviews": 547,
+    "isNew": false,
+    "isBestSeller": false,
+    "colors": [
+      "Pink",
+      "Gold"
+    ],
+    "sizes": [
+      "One Size"
+    ],
+    "inStock": true
+  },
+  {
+    "id": 308,
+    "name": "Zari Work Wedding Potli Bag",
+    "slug": "zari-work-wedding-potli-bag",
+    "category": "accessories",
+    "subcategory": "handbags",
+    "type": "accessory",
+    "price": 899,
+    "originalPrice": 1799,
+    "currency": "INR",
+    "image": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=600&q=80&item=308",
+    "badge": "Regular",
+    "rating": 4.1,
+    "reviews": 1764,
+    "isNew": false,
+    "isBestSeller": false,
+    "colors": [
+      "Maroon",
+      "Gold"
+    ],
+    "sizes": [
+      "One Size"
+    ],
+    "inStock": true
+  },
+  {
+    "id": 309,
+    "name": "Quilted Women Sling Bag",
+    "slug": "quilted-women-sling-bag",
+    "category": "accessories",
+    "subcategory": "handbags",
+    "type": "accessory",
+    "price": 999,
+    "originalPrice": 1999,
+    "currency": "INR",
+    "image": "https://images.unsplash.com/photo-1552346154-21d32810aba3?auto=format&fit=crop&w=600&q=80&item=309",
+    "badge": "Regular",
+    "rating": 4.9,
+    "reviews": 1456,
+    "isNew": false,
+    "isBestSeller": false,
+    "colors": [
+      "Black"
+    ],
+    "sizes": [
+      "One Size"
+    ],
+    "inStock": true
+  },
+  {
+    "id": 310,
+    "name": "Structured Everyday Tote Bag",
+    "slug": "structured-everyday-tote-bag",
+    "category": "accessories",
+    "subcategory": "handbags",
+    "type": "accessory",
+    "price": 1199,
+    "originalPrice": 2399,
+    "currency": "INR",
+    "image": "https://images.unsplash.com/photo-1614252369475-5311b9a6f2a3?auto=format&fit=crop&w=600&q=80&item=310",
+    "badge": "Regular",
+    "rating": 4.0,
+    "reviews": 1054,
+    "isNew": false,
+    "isBestSeller": false,
+    "colors": [
+      "Tan"
+    ],
+    "sizes": [
+      "One Size"
+    ],
+    "inStock": true
+  },
+  {
+    "id": 311,
+    "name": "Embroidered Ethnic Clutch",
+    "slug": "embroidered-ethnic-clutch",
+    "category": "accessories",
+    "subcategory": "clutches",
+    "type": "accessory",
+    "price": 699,
+    "originalPrice": 1399,
+    "currency": "INR",
+    "image": "https://images.unsplash.com/photo-1603487742131-4160ec999306?auto=format&fit=crop&w=600&q=80&item=311",
+    "badge": "Regular",
+    "rating": 4.1,
+    "reviews": 985,
+    "isNew": false,
+    "isBestSeller": false,
+    "colors": [
+      "Gold"
+    ],
+    "sizes": [
+      "One Size"
+    ],
+    "inStock": true
+  },
+  {
+    "id": 312,
+    "name": "Printed Fabric Wallet",
+    "slug": "printed-fabric-wallet",
+    "category": "accessories",
+    "subcategory": "wallets",
+    "type": "accessory",
+    "price": 299,
+    "originalPrice": 599,
+    "currency": "INR",
+    "image": "https://images.unsplash.com/photo-1525966222134-fcfa99b8ae77?auto=format&fit=crop&w=600&q=80&item=312",
+    "badge": "Regular",
+    "rating": 4.7,
+    "reviews": 782,
+    "isNew": false,
+    "isBestSeller": false,
+    "colors": [
+      "Multicolor"
+    ],
+    "sizes": [
+      "One Size"
+    ],
+    "inStock": true
+  },
+  {
+    "id": 313,
+    "name": "Men Classic Bifold Wallet",
+    "slug": "men-classic-bifold-wallet",
+    "category": "accessories",
+    "subcategory": "wallets",
+    "type": "accessory",
+    "price": 599,
+    "originalPrice": 1199,
+    "currency": "INR",
+    "image": "https://images.unsplash.com/photo-1514989940723-e8e51635b782?auto=format&fit=crop&w=600&q=80&item=313",
+    "badge": "Regular",
+    "rating": 4.5,
+    "reviews": 6800,
+    "isNew": false,
+    "isBestSeller": false,
+    "colors": [
+      "Brown"
+    ],
+    "sizes": [
+      "One Size"
+    ],
+    "inStock": true
+  },
+  {
+    "id": 314,
+    "name": "Men Reversible Casual Belt",
+    "slug": "men-reversible-casual-belt",
+    "category": "accessories",
+    "subcategory": "belts",
+    "type": "accessory",
+    "price": 499,
+    "originalPrice": 999,
+    "currency": "INR",
+    "image": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=600&q=80&item=314",
+    "badge": "Regular",
+    "rating": 4.4,
+    "reviews": 2200,
+    "isNew": false,
+    "isBestSeller": false,
+    "colors": [
+      "Black",
+      "Brown"
+    ],
+    "sizes": [
+      "32",
+      "34",
+      "36",
+      "38"
+    ],
+    "inStock": true
+  },
+  {
+    "id": 315,
+    "name": "Men Polarized Aviator Sunglasses",
+    "slug": "men-polarized-aviator-sunglasses",
+    "category": "accessories",
+    "subcategory": "sunglasses",
+    "type": "accessory",
+    "price": 799,
+    "originalPrice": 1599,
+    "currency": "INR",
+    "image": "https://images.unsplash.com/photo-1630019852942-f89202989a59?auto=format&fit=crop&w=600&q=80&item=315",
+    "badge": "Regular",
+    "rating": 4.8,
+    "reviews": 1591,
+    "isNew": false,
+    "isBestSeller": false,
+    "colors": [
+      "Black"
+    ],
+    "sizes": [
+      "One Size"
+    ],
+    "inStock": true
+  },
+  {
+    "id": 316,
+    "name": "Men Textured Necktie",
+    "slug": "men-textured-necktie",
+    "category": "accessories",
+    "subcategory": "ties",
+    "type": "accessory",
+    "price": 399,
+    "originalPrice": 799,
+    "currency": "INR",
+    "image": "https://images.unsplash.com/photo-1617038220319-276d3cfab638?auto=format&fit=crop&w=600&q=80&item=316",
+    "badge": "Regular",
+    "rating": 4.0,
+    "reviews": 1739,
+    "isNew": false,
+    "isBestSeller": false,
+    "colors": [
+      "Navy"
+    ],
+    "sizes": [
+      "One Size"
+    ],
+    "inStock": true
+  },
+  {
+    "id": 317,
+    "name": "Men Stainless Steel Analog Watch",
+    "slug": "men-stainless-steel-analog-watch",
+    "category": "accessories",
+    "subcategory": "watches",
+    "type": "accessory",
+    "price": 1499,
+    "originalPrice": 2999,
+    "currency": "INR",
+    "image": "https://images.unsplash.com/photo-1535632066927-ab7c9ab60908?auto=format&fit=crop&w=600&q=80&item=317",
+    "badge": "Regular",
+    "rating": 4.7,
+    "reviews": 447,
+    "isNew": false,
+    "isBestSeller": false,
+    "colors": [
+      "Silver"
+    ],
+    "sizes": [
+      "One Size"
+    ],
+    "inStock": true
+  },
+  {
+    "id": 318,
+    "name": "Women Minimal Analog Watch",
+    "slug": "women-minimal-analog-watch",
+    "category": "accessories",
+    "subcategory": "watches",
+    "type": "accessory",
+    "price": 1299,
+    "originalPrice": 2599,
+    "currency": "INR",
+    "image": "https://images.unsplash.com/photo-1635767798638-3665a6f6f5b2?auto=format&fit=crop&w=600&q=80&item=318",
+    "badge": "Regular",
+    "rating": 4.7,
+    "reviews": 447,
+    "isNew": false,
+    "isBestSeller": false,
+    "colors": [
+      "Rose Gold"
+    ],
+    "sizes": [
+      "One Size"
+    ],
+    "inStock": true
+  },
+  {
+    "id": 319,
+    "name": "Printed Cotton Hair Scrunchies Set",
+    "slug": "printed-cotton-hair-scrunchies-set",
+    "category": "accessories",
+    "subcategory": "hair-accessories",
+    "type": "accessory",
+    "price": 199,
+    "originalPrice": 399,
+    "currency": "INR",
+    "image": "https://images.unsplash.com/photo-1611652022419-a9419f74343d?auto=format&fit=crop&w=600&q=80&item=319",
+    "badge": "Regular",
+    "rating": 4.0,
+    "reviews": 192,
+    "isNew": false,
+    "isBestSeller": false,
+    "colors": [
+      "Multicolor"
+    ],
+    "sizes": [
+      "One Size"
+    ],
+    "inStock": true
+  },
+  {
+    "id": 320,
+    "name": "Pearl Hair Clip Set",
+    "slug": "pearl-hair-clip-set",
+    "category": "accessories",
+    "subcategory": "hair-accessories",
+    "type": "accessory",
+    "price": 249,
+    "originalPrice": 499,
+    "currency": "INR",
+    "image": "https://images.unsplash.com/photo-1617038260897-41a1f14a8ca0?auto=format&fit=crop&w=600&q=80&item=320",
+    "badge": "Regular",
+    "rating": 4.8,
+    "reviews": 194,
+    "isNew": false,
+    "isBestSeller": false,
+    "colors": [
+      "Pearl"
+    ],
+    "sizes": [
+      "One Size"
+    ],
+    "inStock": true
+  },
+  {
+    "id": 321,
+    "name": "Decorative Saree Waist Belt",
+    "slug": "decorative-saree-waist-belt",
+    "category": "accessories",
+    "subcategory": "waist-belts",
+    "type": "accessory",
+    "price": 549,
+    "originalPrice": 1099,
+    "currency": "INR",
+    "image": "https://images.unsplash.com/photo-1611591437281-460bfbe1220a?auto=format&fit=crop&w=600&q=80&item=321",
+    "badge": "Regular",
+    "rating": 4.6,
+    "reviews": 1235,
+    "isNew": false,
+    "isBestSeller": false,
+    "colors": [
+      "Gold"
+    ],
+    "sizes": [
+      "Adjustable"
+    ],
+    "inStock": true
+  },
+  {
+    "id": 322,
+    "name": "Men Cotton Printed Pocket Square",
+    "slug": "men-cotton-printed-pocket-square",
+    "category": "accessories",
+    "subcategory": "pocket-squares",
+    "type": "accessory",
+    "price": 199,
+    "originalPrice": 399,
+    "currency": "INR",
+    "image": "https://images.unsplash.com/photo-1599643478518-a784e5dc4c8f?auto=format&fit=crop&w=600&q=80&item=322",
+    "badge": "Regular",
+    "rating": 4.2,
+    "reviews": 1548,
+    "isNew": false,
+    "isBestSeller": false,
+    "colors": [
+      "Navy"
+    ],
+    "sizes": [
+      "One Size"
+    ],
+    "inStock": true
+  },
+  {
+    "id": 323,
+    "name": "Unisex Canvas Casual Backpack",
+    "slug": "unisex-canvas-casual-backpack",
+    "category": "accessories",
+    "subcategory": "backpacks",
+    "type": "accessory",
+    "price": 1299,
+    "originalPrice": 2599,
+    "currency": "INR",
+    "image": "https://images.unsplash.com/photo-1599643477877-530eb83abc8e?auto=format&fit=crop&w=600&q=80&item=323",
+    "badge": "Regular",
+    "rating": 4.8,
+    "reviews": 824,
+    "isNew": false,
+    "isBestSeller": false,
+    "colors": [
+      "Olive"
+    ],
+    "sizes": [
+      "One Size"
+    ],
+    "inStock": true
+  },
+  {
+    "id": 324,
+    "name": "Men Leather-Look Card Holder",
+    "slug": "men-leather-look-card-holder",
+    "category": "accessories",
+    "subcategory": "wallets",
+    "type": "accessory",
+    "price": 349,
+    "originalPrice": 699,
+    "currency": "INR",
+    "image": "https://images.unsplash.com/photo-1548036328-c9fa89d128fa?auto=format&fit=crop&w=600&q=80&item=324",
+    "badge": "Regular",
+    "rating": 4.8,
+    "reviews": 32,
+    "isNew": false,
+    "isBestSeller": false,
+    "colors": [
+      "Black"
+    ],
+    "sizes": [
+      "One Size"
+    ],
+    "inStock": true
+  },
+  {
+    "id": 325,
+    "name": "Women Embroidered Punjabi Jutti",
+    "slug": "women-embroidered-punjabi-jutti",
+    "category": "footwear",
+    "subcategory": "juttis",
+    "type": "footwear",
+    "price": 899,
+    "originalPrice": 1799,
+    "currency": "INR",
+    "image": "https://images.unsplash.com/photo-1543163521-1bf539c55dd2?auto=format&fit=crop&w=600&q=80&item=325",
+    "badge": "Regular",
+    "rating": 4.8,
+    "reviews": 1257,
+    "isNew": false,
+    "isBestSeller": false,
+    "colors": [
+      "Multicolor"
+    ],
+    "sizes": [
+      "UK 3",
+      "UK 4",
+      "UK 5",
+      "UK 6",
+      "UK 7"
+    ],
+    "inStock": true
+  },
+  {
+    "id": 326,
+    "name": "Women Tan Kolhapuri Flats",
+    "slug": "women-tan-kolhapuri-flats",
+    "category": "footwear",
+    "subcategory": "kolhapuri",
+    "type": "footwear",
+    "price": 799,
+    "originalPrice": 1599,
+    "currency": "INR",
+    "image": "https://images.unsplash.com/photo-1562273138-f46be4ebdf33?auto=format&fit=crop&w=600&q=80&item=326",
+    "badge": "Regular",
+    "rating": 4.2,
+    "reviews": 1158,
+    "isNew": false,
+    "isBestSeller": false,
+    "colors": [
+      "Tan"
+    ],
+    "sizes": [
+      "UK 3",
+      "UK 4",
+      "UK 5",
+      "UK 6",
+      "UK 7"
+    ],
+    "inStock": true
+  },
+  {
+    "id": 327,
+    "name": "Women Mirror Work Mojari",
+    "slug": "women-mirror-work-mojari",
+    "category": "footwear",
+    "subcategory": "mojari",
+    "type": "footwear",
+    "price": 999,
+    "originalPrice": 1999,
+    "currency": "INR",
+    "image": "https://images.unsplash.com/photo-1515347619252-60a4bf4fff4f?auto=format&fit=crop&w=600&q=80&item=327",
+    "badge": "Regular",
+    "rating": 4.8,
+    "reviews": 680,
+    "isNew": false,
+    "isBestSeller": false,
+    "colors": [
+      "Gold"
+    ],
+    "sizes": [
+      "UK 3",
+      "UK 4",
+      "UK 5",
+      "UK 6",
+      "UK 7"
+    ],
+    "inStock": true
+  },
+  {
+    "id": 328,
+    "name": "Women Floral Embellished Jutti",
+    "slug": "women-floral-embellished-jutti",
+    "category": "footwear",
+    "subcategory": "juttis",
+    "type": "footwear",
+    "price": 849,
+    "originalPrice": 1699,
+    "currency": "INR",
+    "image": "https://images.unsplash.com/photo-1531310197839-ccf54634509e?auto=format&fit=crop&w=600&q=80&item=328",
+    "badge": "Regular",
+    "rating": 4.7,
+    "reviews": 355,
+    "isNew": false,
+    "isBestSeller": false,
+    "colors": [
+      "Pink"
+    ],
+    "sizes": [
+      "UK 3",
+      "UK 4",
+      "UK 5",
+      "UK 6",
+      "UK 7"
+    ],
+    "inStock": true
+  },
+  {
+    "id": 329,
+    "name": "Women Daily Wear Flat Sandals",
+    "slug": "women-daily-wear-flat-sandals",
+    "category": "footwear",
+    "subcategory": "sandals",
+    "type": "footwear",
+    "price": 599,
+    "originalPrice": 1199,
+    "currency": "INR",
+    "image": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=600&q=80&item=329",
+    "badge": "Regular",
+    "rating": 3.8,
+    "reviews": 1834,
+    "isNew": false,
+    "isBestSeller": false,
+    "colors": [
+      "Black"
+    ],
+    "sizes": [
+      "UK 3",
+      "UK 4",
+      "UK 5",
+      "UK 6",
+      "UK 7"
+    ],
+    "inStock": true
+  },
+  {
+    "id": 330,
+    "name": "Women Braided Strap Comfort Sandals",
+    "slug": "women-braided-strap-comfort-sandals",
+    "category": "footwear",
+    "subcategory": "sandals",
+    "type": "footwear",
+    "price": 699,
+    "originalPrice": 1399,
+    "currency": "INR",
+    "image": "https://images.unsplash.com/photo-1552346154-21d32810aba3?auto=format&fit=crop&w=600&q=80&item=330",
+    "badge": "Regular",
+    "rating": 4.5,
+    "reviews": 1827,
+    "isNew": false,
+    "isBestSeller": false,
+    "colors": [
+      "Brown"
+    ],
+    "sizes": [
+      "UK 3",
+      "UK 4",
+      "UK 5",
+      "UK 6",
+      "UK 7"
+    ],
+    "inStock": true
+  },
+  {
+    "id": 331,
+    "name": "Women Gold Festive Heels",
+    "slug": "women-gold-festive-heels",
+    "category": "footwear",
+    "subcategory": "heels",
+    "type": "footwear",
+    "price": 1199,
+    "originalPrice": 2399,
+    "currency": "INR",
+    "image": "https://images.unsplash.com/photo-1614252369475-5311b9a6f2a3?auto=format&fit=crop&w=600&q=80&item=331",
+    "badge": "Regular",
+    "rating": 4.7,
+    "reviews": 229,
+    "isNew": false,
+    "isBestSeller": false,
+    "colors": [
+      "Gold"
+    ],
+    "sizes": [
+      "UK 3",
+      "UK 4",
+      "UK 5",
+      "UK 6",
+      "UK 7"
+    ],
+    "inStock": true
+  },
+  {
+    "id": 332,
+    "name": "Women Block Heel Party Sandals",
+    "slug": "women-block-heel-party-sandals",
+    "category": "footwear",
+    "subcategory": "heels",
+    "type": "footwear",
+    "price": 1099,
+    "originalPrice": 2199,
+    "currency": "INR",
+    "image": "https://images.unsplash.com/photo-1603487742131-4160ec999306?auto=format&fit=crop&w=600&q=80&item=332",
+    "badge": "Regular",
+    "rating": 4.4,
+    "reviews": 1157,
+    "isNew": false,
+    "isBestSeller": false,
+    "colors": [
+      "Black"
+    ],
+    "sizes": [
+      "UK 3",
+      "UK 4",
+      "UK 5",
+      "UK 6",
+      "UK 7"
+    ],
+    "inStock": true
+  },
+  {
+    "id": 333,
+    "name": "Women Beige Ballet Flats",
+    "slug": "women-beige-ballet-flats",
+    "category": "footwear",
+    "subcategory": "flats",
+    "type": "footwear",
+    "price": 649,
+    "originalPrice": 1299,
+    "currency": "INR",
+    "image": "https://images.unsplash.com/photo-1525966222134-fcfa99b8ae77?auto=format&fit=crop&w=600&q=80&item=333",
+    "badge": "Regular",
+    "rating": 4.5,
+    "reviews": 792,
+    "isNew": false,
+    "isBestSeller": false,
+    "colors": [
+      "Beige"
+    ],
+    "sizes": [
+      "UK 3",
+      "UK 4",
+      "UK 5",
+      "UK 6",
+      "UK 7"
+    ],
+    "inStock": true
+  },
+  {
+    "id": 334,
+    "name": "Women Slip-On Casual Loafers",
+    "slug": "women-slip-on-casual-loafers",
+    "category": "footwear",
+    "subcategory": "loafers",
+    "type": "footwear",
+    "price": 899,
+    "originalPrice": 1799,
+    "currency": "INR",
+    "image": "https://images.unsplash.com/photo-1514989940723-e8e51635b782?auto=format&fit=crop&w=600&q=80&item=334",
+    "badge": "Regular",
+    "rating": 4.4,
+    "reviews": 873,
+    "isNew": false,
+    "isBestSeller": false,
+    "colors": [
+      "Tan"
+    ],
+    "sizes": [
+      "UK 3",
+      "UK 4",
+      "UK 5",
+      "UK 6",
+      "UK 7"
+    ],
+    "inStock": true
+  },
+  {
+    "id": 335,
+    "name": "Women Cushioned Everyday Slides",
+    "slug": "women-cushioned-everyday-slides",
+    "category": "footwear",
+    "subcategory": "slides",
+    "type": "footwear",
+    "price": 499,
+    "originalPrice": 999,
+    "currency": "INR",
+    "image": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=600&q=80&item=335",
+    "badge": "Regular",
+    "rating": 4.9,
+    "reviews": 1263,
+    "isNew": false,
+    "isBestSeller": false,
+    "colors": [
+      "Black"
+    ],
+    "sizes": [
+      "UK 3",
+      "UK 4",
+      "UK 5",
+      "UK 6",
+      "UK 7"
+    ],
+    "inStock": true
+  },
+  {
+    "id": 336,
+    "name": "Women Ethnic Beaded Flat Sandals",
+    "slug": "women-ethnic-beaded-flat-sandals",
+    "category": "footwear",
+    "subcategory": "sandals",
+    "type": "footwear",
+    "price": 749,
+    "originalPrice": 1499,
+    "currency": "INR",
+    "image": "https://images.unsplash.com/photo-1630019852942-f89202989a59?auto=format&fit=crop&w=600&q=80&item=336",
+    "badge": "Regular",
+    "rating": 4.2,
+    "reviews": 115,
+    "isNew": false,
+    "isBestSeller": false,
+    "colors": [
+      "Maroon"
+    ],
+    "sizes": [
+      "UK 3",
+      "UK 4",
+      "UK 5",
+      "UK 6",
+      "UK 7"
+    ],
+    "inStock": true
+  },
+  {
+    "id": 337,
+    "name": "Women White Casual Sneakers",
+    "slug": "women-white-casual-sneakers",
+    "category": "footwear",
+    "subcategory": "sneakers",
+    "type": "footwear",
+    "price": 1299,
+    "originalPrice": 2599,
+    "currency": "INR",
+    "image": "https://images.unsplash.com/photo-1617038220319-276d3cfab638?auto=format&fit=crop&w=600&q=80&item=337",
+    "badge": "Regular",
+    "rating": 4.2,
+    "reviews": 1526,
+    "isNew": false,
+    "isBestSeller": false,
+    "colors": [
+      "White"
+    ],
+    "sizes": [
+      "UK 3",
+      "UK 4",
+      "UK 5",
+      "UK 6",
+      "UK 7"
+    ],
+    "inStock": true
+  },
+  {
+    "id": 338,
+    "name": "Women Lightweight Walking Shoes",
+    "slug": "women-lightweight-walking-shoes",
+    "category": "footwear",
+    "subcategory": "sports-shoes",
+    "type": "footwear",
+    "price": 1499,
+    "originalPrice": 2999,
+    "currency": "INR",
+    "image": "https://images.unsplash.com/photo-1535632066927-ab7c9ab60908?auto=format&fit=crop&w=600&q=80&item=338",
+    "badge": "Regular",
+    "rating": 3.9,
+    "reviews": 1169,
+    "isNew": false,
+    "isBestSeller": false,
+    "colors": [
+      "Grey"
+    ],
+    "sizes": [
+      "UK 3",
+      "UK 4",
+      "UK 5",
+      "UK 6",
+      "UK 7"
+    ],
+    "inStock": true
+  },
+  {
+    "id": 339,
+    "name": "Women Printed Fabric Espadrilles",
+    "slug": "women-printed-fabric-espadrilles",
+    "category": "footwear",
+    "subcategory": "flats",
+    "type": "footwear",
+    "price": 799,
+    "originalPrice": 1599,
+    "currency": "INR",
+    "image": "https://images.unsplash.com/photo-1635767798638-3665a6f6f5b2?auto=format&fit=crop&w=600&q=80&item=339",
+    "badge": "Regular",
+    "rating": 4.2,
+    "reviews": 899,
+    "isNew": false,
+    "isBestSeller": false,
+    "colors": [
+      "Multicolor"
+    ],
+    "sizes": [
+      "UK 3",
+      "UK 4",
+      "UK 5",
+      "UK 6",
+      "UK 7"
+    ],
+    "inStock": true
+  },
+  {
+    "id": 340,
+    "name": "Men Brown Ethnic Mojari",
+    "slug": "men-brown-ethnic-mojari",
+    "category": "footwear",
+    "subcategory": "mojari",
+    "type": "footwear",
+    "price": 1199,
+    "originalPrice": 2399,
+    "currency": "INR",
+    "image": "https://images.unsplash.com/photo-1611652022419-a9419f74343d?auto=format&fit=crop&w=600&q=80&item=340",
+    "badge": "Regular",
+    "rating": 4.8,
+    "reviews": 956,
+    "isNew": false,
+    "isBestSeller": false,
+    "colors": [
+      "Brown"
+    ],
+    "sizes": [
+      "UK 6",
+      "UK 7",
+      "UK 8",
+      "UK 9",
+      "UK 10"
+    ],
+    "inStock": true
+  },
+  {
+    "id": 341,
+    "name": "Men Traditional Embroidered Jutti",
+    "slug": "men-traditional-embroidered-jutti",
+    "category": "footwear",
+    "subcategory": "juttis",
+    "type": "footwear",
+    "price": 999,
+    "originalPrice": 1999,
+    "currency": "INR",
+    "image": "https://images.unsplash.com/photo-1617038260897-41a1f14a8ca0?auto=format&fit=crop&w=600&q=80&item=341",
+    "badge": "Regular",
+    "rating": 3.9,
+    "reviews": 1550,
+    "isNew": false,
+    "isBestSeller": false,
+    "colors": [
+      "Navy"
+    ],
+    "sizes": [
+      "UK 6",
+      "UK 7",
+      "UK 8",
+      "UK 9",
+      "UK 10"
+    ],
+    "inStock": true
+  },
+  {
+    "id": 342,
+    "name": "Men Tan Kolhapuri Sandals",
+    "slug": "men-tan-kolhapuri-sandals",
+    "category": "footwear",
+    "subcategory": "kolhapuri",
+    "type": "footwear",
+    "price": 1499,
+    "originalPrice": 2999,
+    "currency": "INR",
+    "image": "https://images.unsplash.com/photo-1611591437281-460bfbe1220a?auto=format&fit=crop&w=600&q=80&item=342",
+    "badge": "Regular",
+    "rating": 3.8,
+    "reviews": 1429,
+    "isNew": false,
+    "isBestSeller": false,
+    "colors": [
+      "Tan"
+    ],
+    "sizes": [
+      "UK 6",
+      "UK 7",
+      "UK 8",
+      "UK 9",
+      "UK 10"
+    ],
+    "inStock": true
+  },
+  {
+    "id": 343,
+    "name": "Men Black Everyday Slides",
+    "slug": "men-black-everyday-slides",
+    "category": "footwear",
+    "subcategory": "slides",
+    "type": "footwear",
+    "price": 599,
+    "originalPrice": 1199,
+    "currency": "INR",
+    "image": "https://images.unsplash.com/photo-1599643478518-a784e5dc4c8f?auto=format&fit=crop&w=600&q=80&item=343",
+    "badge": "Regular",
+    "rating": 4.7,
+    "reviews": 981,
+    "isNew": false,
+    "isBestSeller": false,
+    "colors": [
+      "Black"
+    ],
+    "sizes": [
+      "UK 6",
+      "UK 7",
+      "UK 8",
+      "UK 9",
+      "UK 10"
+    ],
+    "inStock": true
+  },
+  {
+    "id": 344,
+    "name": "Men Casual Canvas Sneakers",
+    "slug": "men-casual-canvas-sneakers",
+    "category": "footwear",
+    "subcategory": "sneakers",
+    "type": "footwear",
+    "price": 1399,
+    "originalPrice": 2799,
+    "currency": "INR",
+    "image": "https://images.unsplash.com/photo-1599643477877-530eb83abc8e?auto=format&fit=crop&w=600&q=80&item=344",
+    "badge": "Regular",
+    "rating": 4.0,
+    "reviews": 841,
+    "isNew": false,
+    "isBestSeller": false,
+    "colors": [
+      "White"
+    ],
+    "sizes": [
+      "UK 6",
+      "UK 7",
+      "UK 8",
+      "UK 9",
+      "UK 10"
+    ],
+    "inStock": true
+  },
+  {
+    "id": 345,
+    "name": "Men Lightweight Running Shoes",
+    "slug": "men-lightweight-running-shoes",
+    "category": "footwear",
+    "subcategory": "sports-shoes",
+    "type": "footwear",
+    "price": 1799,
+    "originalPrice": 3599,
+    "currency": "INR",
+    "image": "https://images.unsplash.com/photo-1548036328-c9fa89d128fa?auto=format&fit=crop&w=600&q=80&item=345",
+    "badge": "Regular",
+    "rating": 4.3,
+    "reviews": 1731,
+    "isNew": false,
+    "isBestSeller": false,
+    "colors": [
+      "Black"
+    ],
+    "sizes": [
+      "UK 6",
+      "UK 7",
+      "UK 8",
+      "UK 9",
+      "UK 10"
+    ],
+    "inStock": true
+  },
+  {
+    "id": 346,
+    "name": "Men Brown Casual Loafers",
+    "slug": "men-brown-casual-loafers",
+    "category": "footwear",
+    "subcategory": "loafers",
+    "type": "footwear",
+    "price": 1299,
+    "originalPrice": 2599,
+    "currency": "INR",
+    "image": "https://images.unsplash.com/photo-1584917865442-de89df76afd3?auto=format&fit=crop&w=600&q=80&item=346",
+    "badge": "Regular",
+    "rating": 4.7,
+    "reviews": 136,
+    "isNew": false,
+    "isBestSeller": false,
+    "colors": [
+      "Brown"
+    ],
+    "sizes": [
+      "UK 6",
+      "UK 7",
+      "UK 8",
+      "UK 9",
+      "UK 10"
+    ],
+    "inStock": true
+  },
+  {
+    "id": 347,
+    "name": "Men Formal Lace-Up Shoes",
+    "slug": "men-formal-lace-up-shoes",
+    "category": "footwear",
+    "subcategory": "formal-shoes",
+    "type": "footwear",
+    "price": 1699,
+    "originalPrice": 3399,
+    "currency": "INR",
+    "image": "https://images.unsplash.com/photo-1566150905458-1bf1fc113f0d?auto=format&fit=crop&w=600&q=80&item=347",
+    "badge": "Regular",
+    "rating": 4.1,
+    "reviews": 1291,
+    "isNew": false,
+    "isBestSeller": false,
+    "colors": [
+      "Black"
+    ],
+    "sizes": [
+      "UK 6",
+      "UK 7",
+      "UK 8",
+      "UK 9",
+      "UK 10"
+    ],
+    "inStock": true
+  },
+  {
+    "id": 348,
+    "name": "Men Office Slip-On Shoes",
+    "slug": "men-office-slip-on-shoes",
+    "category": "footwear",
+    "subcategory": "formal-shoes",
+    "type": "footwear",
+    "price": 1499,
+    "originalPrice": 2999,
+    "currency": "INR",
+    "image": "https://images.unsplash.com/photo-1627123424574-724758594e93?auto=format&fit=crop&w=600&q=80&item=348",
+    "badge": "Regular",
+    "rating": 4.5,
+    "reviews": 556,
+    "isNew": false,
+    "isBestSeller": false,
+    "colors": [
+      "Black"
+    ],
+    "sizes": [
+      "UK 6",
+      "UK 7",
+      "UK 8",
+      "UK 9",
+      "UK 10"
+    ],
+    "inStock": true
+  },
+  {
+    "id": 349,
+    "name": "Men Woven Strap Casual Sandals",
+    "slug": "men-woven-strap-casual-sandals",
+    "category": "footwear",
+    "subcategory": "sandals",
+    "type": "footwear",
+    "price": 899,
+    "originalPrice": 1799,
+    "currency": "INR",
+    "image": "https://images.unsplash.com/photo-1553062407-98eeb64c6a62?auto=format&fit=crop&w=600&q=80&item=349",
+    "badge": "Regular",
+    "rating": 4.3,
+    "reviews": 281,
+    "isNew": false,
+    "isBestSeller": false,
+    "colors": [
+      "Brown"
+    ],
+    "sizes": [
+      "UK 6",
+      "UK 7",
+      "UK 8",
+      "UK 9",
+      "UK 10"
+    ],
+    "inStock": true
+  },
+  {
+    "id": 350,
+    "name": "Men Sporty Walking Shoes",
+    "slug": "men-sporty-walking-shoes",
+    "category": "footwear",
+    "subcategory": "sports-shoes",
+    "type": "footwear",
+    "price": 1599,
+    "originalPrice": 3199,
+    "currency": "INR",
+    "image": "https://images.unsplash.com/photo-1511499767150-a48a237f0083?auto=format&fit=crop&w=600&q=80&item=350",
+    "badge": "Regular",
+    "rating": 4.2,
+    "reviews": 1798,
+    "isNew": false,
+    "isBestSeller": false,
+    "colors": [
+      "Navy"
+    ],
+    "sizes": [
+      "UK 6",
+      "UK 7",
+      "UK 8",
+      "UK 9",
+      "UK 10"
+    ],
+    "inStock": true
+  },
+  {
+    "id": 351,
+    "name": "Men Traditional Black Nagra Mojari",
+    "slug": "men-traditional-black-nagra-mojari",
+    "category": "footwear",
+    "subcategory": "mojari",
+    "type": "footwear",
+    "price": 1099,
+    "originalPrice": 2199,
+    "currency": "INR",
+    "image": "https://images.unsplash.com/photo-1598033129183-c4f50c736f10?auto=format&fit=crop&w=600&q=80&item=351",
+    "badge": "Regular",
+    "rating": 4.7,
+    "reviews": 98,
+    "isNew": false,
+    "isBestSeller": false,
+    "colors": [
+      "Black"
+    ],
+    "sizes": [
+      "UK 6",
+      "UK 7",
+      "UK 8",
+      "UK 9",
+      "UK 10"
+    ],
+    "inStock": true
+  },
+  {
+    "id": 352,
+    "name": "Women Rose Gold Party Heels",
+    "slug": "women-rose-gold-party-heels",
+    "category": "footwear",
+    "subcategory": "heels",
+    "type": "footwear",
+    "price": 1399,
+    "originalPrice": 2799,
+    "currency": "INR",
+    "image": "https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=600&q=80&item=352",
+    "badge": "Regular",
+    "rating": 4.5,
+    "reviews": 94,
+    "isNew": false,
+    "isBestSeller": false,
+    "colors": [
+      "Rose Gold"
+    ],
+    "sizes": [
+      "UK 3",
+      "UK 4",
+      "UK 5",
+      "UK 6",
+      "UK 7"
+    ],
+    "inStock": true
+  },
+  {
+    "id": 353,
+    "name": "Women Soft Footbed Casual Slides",
+    "slug": "women-soft-footbed-casual-slides",
+    "category": "footwear",
+    "subcategory": "slides",
+    "type": "footwear",
+    "price": 549,
+    "originalPrice": 1099,
+    "currency": "INR",
+    "image": "https://images.unsplash.com/photo-1524592094714-0f0654e20314?auto=format&fit=crop&w=600&q=80&item=353",
+    "badge": "Regular",
+    "rating": 4.7,
+    "reviews": 1672,
+    "isNew": false,
+    "isBestSeller": false,
+    "colors": [
+      "Olive"
+    ],
+    "sizes": [
+      "UK 3",
+      "UK 4",
+      "UK 5",
+      "UK 6",
+      "UK 7"
+    ],
+    "inStock": true
+  },
+  {
+    "id": 354,
+    "name": "Women Red Bridal Mojari",
+    "slug": "women-red-bridal-mojari",
+    "category": "footwear",
+    "subcategory": "mojari",
+    "type": "footwear",
+    "price": 1299,
+    "originalPrice": 2599,
+    "currency": "INR",
+    "image": "https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?auto=format&fit=crop&w=600&q=80&item=354",
+    "badge": "Regular",
+    "rating": 4.8,
+    "reviews": 1715,
+    "isNew": false,
+    "isBestSeller": false,
+    "colors": [
+      "Red"
+    ],
+    "sizes": [
+      "UK 3",
+      "UK 4",
+      "UK 5",
+      "UK 6",
+      "UK 7"
+    ],
+    "inStock": true
+  }
+]

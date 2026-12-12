@@ -1,0 +1,337 @@
+/* footwear PAGE */
+
+.footwear-page {
+  width: 100%;
+  padding: 30px 5%;
+  background: #f4fff8;
+}
+
+
+/* footwear HEADING */
+
+.footwear-heading {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.footwear-heading p {
+  color: #587461;
+  font-size: 13px;
+  letter-spacing: 2px;
+  margin-bottom: 10px;
+}
+
+.footwear-heading h1 {
+  color: #15492d;
+  font-size: 38px;
+  margin-bottom: 10px;
+}
+
+.footwear-heading span {
+  color: #587461;
+  font-size: 15px;
+}
+
+
+/* footwear BANNER */
+
+.footwear-banner {
+  width: 100%;
+  min-height: 350px;
+  margin-bottom: 45px;
+  padding: 50px;
+  display: flex;
+  align-items: center;
+  border-radius: 12px;
+
+  background-image:
+  linear-gradient(
+    90deg,
+    rgba(15, 40, 27, 0.8),
+    rgba(15, 40, 27, 0.1)
+  ),
+  url("https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=1600");
+
+  background-size: cover;
+  background-position: center;
+}
+
+.footwear-banner-content {
+  max-width: 500px;
+  color: white;
+}
+
+.footwear-banner-content p {
+  font-size: 12px;
+  letter-spacing: 3px;
+  margin-bottom: 15px;
+}
+
+.footwear-banner-content h2 {
+  font-size: 42px;
+  margin-bottom: 15px;
+}
+
+.footwear-banner-content span {
+  display: block;
+  font-size: 15px;
+  line-height: 1.7;
+  margin-bottom: 25px;
+}
+
+.footwear-banner-content button {
+  padding: 13px 25px;
+  background: #effcf5;
+  color: #15492d;
+  border: none;
+  border-radius: 5px;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.footwear-banner-content button:hover {
+  background: #15492d;
+  color: white;
+}
+
+
+/* CATEGORY SECTION */
+
+.footwear-categories {
+  margin-bottom: 40px;
+}
+
+.footwear-categories-heading {
+  margin-bottom: 20px;
+}
+
+.footwear-categories-heading p {
+  color: #587461;
+  font-size: 12px;
+  letter-spacing: 2px;
+  margin-bottom: 8px;
+}
+
+.footwear-categories-heading h2 {
+  color: #15492d;
+  font-size: 26px;
+}
+
+.footwear-category-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.footwear-category-list button {
+  padding: 11px 20px;
+  background: white;
+  color: #15492d;
+  border: 1px solid #dce8e1;
+  border-radius: 25px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.footwear-category-list button:hover,
+.footwear-category-list button.active {
+  background: #15492d;
+  color: white;
+  border-color: #15492d;
+  transition: 0.7s ease;
+}
+
+
+/* TOOLBAR */
+
+.footwear-toolbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 15px;
+  padding: 18px 0;
+  margin-bottom: 25px;
+  border-top: 1px solid #dce8e1;
+  border-bottom: 1px solid #dce8e1;
+}
+
+.footwear-toolbar > p {
+  color: #587461;
+  font-size: 14px;
+}
+
+
+/* PRICE FILTER */
+
+.footwear-price-filter {
+  display: flex;
+  gap: 10px;
+}
+
+.footwear-price-filter input {
+  width: 115px;
+  padding: 10px;
+  border: 1px solid #dce8e1;
+  border-radius: 5px;
+  outline: none;
+}
+
+.footwear-price-filter input:focus {
+  border-color: #15492d;
+}
+
+
+/* CATEGORY AND SORT SELECT */
+
+.footwear-toolbar select {
+  padding: 10px;
+  border: 1px solid #dce8e1;
+  border-radius: 5px;
+  background: white;
+  color: #15492d;
+  outline: none;
+  cursor: pointer;
+  margin-left: 8px;
+}
+
+
+/* PRODUCTS GRID */
+
+.footwear-products {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 25px;
+}
+
+/* NO PRODUCTS FOUND */
+
+.footwear-empty {
+  grid-column: 1 / -1;
+  width: 100%;
+  padding: 60px 20px;
+  text-align: center;
+}
+
+.footwear-empty h2 {
+  color: #15492d;
+  font-size: 25px;
+  margin-bottom: 12px;
+}
+
+.footwear-empty p {
+  color: #587461;
+  font-size: 14px;
+  margin-bottom: 20px;
+}
+
+.footwear-empty button {
+  padding: 12px 25px;
+  background: #15492d;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.footwear-empty button:hover {
+  background: #1c2821;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 992px) {
+  .footwear-products {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .footwear-banner {
+    min-height: 300px;
+  }
+}
+
+
+@media (max-width: 768px) {
+  .footwear-page {
+    padding: 25px 4%;
+  }
+
+  .footwear-heading h1 {
+    font-size: 30px;
+  }
+
+  .footwear-banner {
+    min-height: 280px;
+    padding: 30px;
+  }
+
+  .footwear-banner-content h2 {
+    font-size: 32px;
+  }
+
+  .footwear-products {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+  }
+
+  .footwear-toolbar {
+    justify-content: flex-start;
+  }
+}
+
+
+@media (max-width: 480px) {
+  .footwear-page {
+    padding: 20px 4%;
+  }
+
+  .footwear-heading h1 {
+    font-size: 26px;
+  }
+
+  .footwear-banner {
+    min-height: 240px;
+    padding: 20px;
+  }
+
+  .footwear-banner-content h2 {
+    font-size: 25px;
+  }
+
+  .footwear-banner-content span {
+    font-size: 13px;
+  }
+
+  .footwear-category-list {
+    gap: 8px;
+  }
+
+  .footwear-category-list button {
+    padding: 9px 14px;
+    font-size: 12px;
+  }
+
+  .footwear-price-filter {
+    width: 100%;
+  }
+
+  .footwear-price-filter input {
+    width: 50%;
+  }
+
+  .footwear-toolbar > div:last-child {
+    display: flex;
+    gap: 8px;
+    width: 100%;
+  }
+
+  .footwear-toolbar select {
+    width: 50%;
+    margin-left: 0;
+  }
+
+  .footwear-products {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px;
+  }
+}

@@ -1,0 +1,156 @@
+.footer{
+    background-color: #1c2821;
+    color: white;
+    padding-top: 60px;
+}
+
+.footer-container{
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr 1fr;
+    gap: 40px;
+    padding: 0 6% 50px;
+}
+
+.footer-brand h2{
+    margin: 0 0 15px;
+    font-size: 28px;
+}
+
+.footer-brand p{
+    max-width: 280px;
+    color: #c9cfcb;
+    font-size: 14px;
+    line-height: 22px;
+}
+
+.footer-links{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.footer-links h3{
+    margin: 0 0 10px;
+    font-size: 15px;
+}
+
+.footer-links a{
+    color: #c9cfcb;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.footer-links a:hover{
+    color: rgb(26, 131, 87);
+}
+
+.footer-bottom p{
+    margin: 0;
+    color: #aeb6b0;
+    font-size: 13px;
+}
+
+
+
+
+
+/* ========================================
+   FOOTER - TABLET VIEW
+======================================== */
+
+@media (max-width: 900px) {
+
+    .footer {
+        padding-top: 50px;
+    }
+
+    .footer-container {
+        grid-template-columns: 2fr 1fr 1fr;
+        gap: 35px;
+
+        padding: 0 5% 45px;
+    }
+
+    .footer-brand {
+        grid-column: 1 / -1;
+    }
+
+    .footer-brand h2 {
+        font-size: 26px;
+    }
+
+    .footer-brand p {
+        max-width: 400px;
+    }
+
+}
+
+
+/* ========================================
+   FOOTER - MOBILE VIEW
+======================================== */
+
+@media (max-width: 600px) {
+
+    .footer {
+        padding-top: 45px;
+    }
+
+    .footer-container {
+        grid-template-columns: repeat(2, 1fr);
+
+        gap: 35px 25px;
+
+        padding: 0 6% 35px;
+    }
+
+
+    /* Brand */
+
+    .footer-brand {
+        grid-column: 1 / -1;
+    }
+
+    .footer-brand h2 {
+        font-size: 24px;
+        margin-bottom: 10px;
+    }
+
+    .footer-brand p {
+        max-width: 300px;
+
+        font-size: 13px;
+        line-height: 20px;
+
+        margin: 0;
+    }
+
+
+    /* Footer Links */
+
+    .footer-links {
+        gap: 9px;
+    }
+
+    .footer-links h3 {
+        margin-bottom: 8px;
+        font-size: 14px;
+    }
+
+    .footer-links a {
+        font-size: 13px;
+    }
+
+
+    /* Bottom */
+
+    .footer-bottom {
+        padding: 16px 6%;
+    }
+
+    .footer-bottom p {
+        font-size: 11px;
+        text-align: center;
+    }
+
+}
