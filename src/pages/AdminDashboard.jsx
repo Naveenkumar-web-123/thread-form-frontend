@@ -44,7 +44,7 @@ const API_URL = import.meta.env.VITE_API_URL || "http://localhost:5000";
     const fetchDashboard = async () => {
       try {
         const response = await fetch(
-          `${API_URL}//api/admin/dashboard`,
+          `${API_URL}/api/admin/dashboard`,
           {
             headers: {
               Authorization: `Bearer ${localStorage.getItem("token")}`,
