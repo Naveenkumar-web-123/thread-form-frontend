@@ -168,6 +168,7 @@ const Home = () => {
       <section className="offer-banner" data-aos="fade-right">
         <img
           src="/images/Serene Sage Ethnic Fashion Portrait.png"
+          alt="Special Offer"
         />
 
         <div className="offer-content">

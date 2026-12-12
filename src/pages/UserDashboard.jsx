@@ -179,7 +179,7 @@ const UserDashboard = ({ product }) => {
       });
 
       setIsEditing(false);
-      setProfileMessage(toast.success("Profile updated successfully!");
+      setProfileMessage(toast.success("Profile updated successfully!"))
     } catch (error) {
       console.log("Profile Update Error:", error);
       setProfileMessage(error.message);
