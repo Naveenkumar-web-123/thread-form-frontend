@@ -84,7 +84,7 @@ const Home = () => {
           </div>
 
           <div className="category-card">
-            <img src="/images/women.jpg" alt="" />
+            <img src="https://thread-form-frontend.netlify.app/images/women.jpg" alt="" />
             <div className="gategory-content">
               <h3>Women</h3>
               <button>Shop Now</button>
