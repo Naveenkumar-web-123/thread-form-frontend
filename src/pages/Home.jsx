@@ -167,7 +167,7 @@ const Home = () => {
       {/* offer banner */}
       <section className="offer-banner" data-aos="fade-right">
         <img
-          src="/public/images/Serene Sage Ethnic Fashion Portrait.png"
+          src="https://marketplace.canva.com/EAFYElY5EE4/1/0/800w/canva-brown-and-white-modern-fashion-banner-landscape-2uXtgbkdkec.jpg"
           alt="Special Offer"
         />
 
