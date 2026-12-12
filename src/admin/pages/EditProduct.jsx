@@ -3,6 +3,8 @@ import { useNavigate, useParams } from "react-router-dom";
 import { ArrowLeft } from "lucide-react";
 import toast from "react-hot-toast";
 
+const API_URL = import.meta.env.VITE_API_URL || "http://localhost:5000";
+
 const EditProduct = () => {
   const navigate = useNavigate();
   const { id } = useParams();
@@ -26,7 +28,7 @@ const EditProduct = () => {
     const fetchProduct = async () => {
       try {
         const response = await fetch(
-          `http://localhost:5000/api/products/${id}`,
+          `${API_URL}/api/products/${id}`,
         );
 
         const data = await response.json();
@@ -75,7 +77,7 @@ const EditProduct = () => {
     setSaving(true);
 
     try {
-      const response = await fetch(`http://localhost:5000/api/products/${id}`, {
+      const response = await fetch(`${API_URL}/api/products/${id}`, {
         method: "PUT",
         headers: {
           "Content-Type": "application/json",

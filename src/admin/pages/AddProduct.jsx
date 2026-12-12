@@ -1,6 +1,9 @@
 import React, { useState } from "react";
 import { useNavigate } from "react-router-dom";
 import { ArrowLeft } from "lucide-react";
+import toast from "react-hot-toast";
+
+const API_URL = import.meta.env.VITE_API_URL || "http://localhost:5000";
 
 const AddProduct = () => {
   const navigate = useNavigate();
@@ -41,7 +44,7 @@ const AddProduct = () => {
         .replace(/\s+/g, "-");
 
       const response = await fetch(
-        "http://localhost:5000/api/products",
+        `${API_URL}/api/products`,
         {
           method: "POST",
           headers: {
@@ -61,14 +64,14 @@ const AddProduct = () => {
       const data = await response.json();
 
       if (response.ok && data.success !== false) {
-        toast.success("Product added successfully!")
+        toast.success("Product added successfully!");
         navigate("/admin/products");
       } else {
-        toast.error(data.message || "Product adding failed")
+        toast.error(data.message || "Product adding failed");
       }
     } catch (error) {
       console.log(error);
-      toast.error("Something went wrong")
+      toast.error("Something went wrong");
     } finally {
       setLoading(false);
     }

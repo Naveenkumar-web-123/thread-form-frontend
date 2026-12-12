@@ -2,6 +2,8 @@ import React, { useEffect, useState } from "react";
 import { Search } from "lucide-react";
 import toast from 'react-hot-toast'
 
+const API_URL = import.meta.env.VITE_API_URL || "http://localhost:5000";
+
 const Orders = () => {
   const [orders, setOrders] = useState([]);
   const [search, setSearch] = useState("");
@@ -10,7 +12,7 @@ const Orders = () => {
   const fetchOrders = async () => {
     try {
       const response = await fetch(
-        "http://localhost:5000/api/admin/orders",
+        `${API_URL}/api/admin/orders`,
         {
           headers: {
             Authorization: `Bearer ${localStorage.getItem("token")}`,
@@ -35,7 +37,7 @@ const Orders = () => {
   const updateStatus = async (id, newStatus) => {
     try {
       const response = await fetch(
-        `http://localhost:5000/api/admin/orders/${id}`,
+        `${API_URL}/api/admin/orders/${id}`,
         {
           method: "PUT",
           headers: {

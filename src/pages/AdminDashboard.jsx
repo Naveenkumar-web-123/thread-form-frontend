@@ -38,12 +38,13 @@ const AdminDashboard = () => {
   const [monthlySales, setMonthlySales] = useState([]);
   const [monthlyOrders, setMonthlyOrders] = useState([]);
   const [categorySales, setCategorySales] = useState([]);
+const API_URL = import.meta.env.VITE_API_URL || "http://localhost:5000";
 
   useEffect(() => {
     const fetchDashboard = async () => {
       try {
         const response = await fetch(
-          "http://localhost:5000//api/admin/dashboard",
+          `${API_URL}//api/admin/dashboard`,
           {
             headers: {
               Authorization: `Bearer ${localStorage.getItem("token")}`,

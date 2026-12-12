@@ -13,6 +13,8 @@ import {
   Legend,
 } from "recharts";
 
+const API_URL = import.meta.env.VITE_API_URL || "http://localhost:5000";
+
 const Analytics = () => {
   const [monthlySales, setMonthlySales] = useState([]);
   const [categorySales, setCategorySales] = useState([]);
@@ -24,7 +26,7 @@ const Analytics = () => {
         const token = localStorage.getItem("token");
 
         const response = await fetch(
-          "http://localhost:5000/api/admin/dashboard",
+          `${API_URL}/api/admin/dashboard`,
           {
             headers: {
               Authorization: `Bearer ${token}`,

@@ -1,6 +1,8 @@
 import React, { useEffect, useState } from "react";
 import { Search, Users } from "lucide-react";
 
+const API_URL = import.meta.env.VITE_API_URL || "http://localhost:5000";
+
 const Customers = () => {
   const [customers, setCustomers] = useState([]);
   const [search, setSearch] = useState("");
@@ -9,7 +11,7 @@ const Customers = () => {
     const fetchCustomers = async () => {
       try {
         const response = await fetch(
-          "http://localhost:5000/api/admin/customers",
+          `${API_URL}/api/admin/customers`,
           {
             headers: {
               Authorization: `Bearer ${localStorage.getItem("token")}`,

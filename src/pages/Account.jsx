@@ -94,9 +94,10 @@ const Account = () => {
       setMessage("");
 
       // REGISTER
+      const API_URL = import.meta.env.VITE_API_URL || "http://localhost:5000";
       if (!isLogin) {
         const response = await fetch(
-          "http://localhost:5000/api/users/register",
+          `${API_URL}//api/users/register`,
           {
             method: "POST",
             headers: {
@@ -134,7 +135,7 @@ const Account = () => {
 
       // LOGIN
       else {
-        const response = await fetch("http://localhost:5000/api/users/login", {
+        const response = await fetch(`${API_URL}//api/users/login`, {
           method: "POST",
           headers: {
             "Content-Type": "application/json",

@@ -135,7 +135,9 @@ const UserDashboard = ({ product }) => {
 
       const userId = savedUser.id || savedUser._id;
 
-      const response = await fetch("http://localhost:5000/api/users/profile", {
+  const API_URL = import.meta.env.VITE_API_URL || "http://localhost:5000";
+
+      const response = await fetch(`${API_URL}//api/users/profile`, {
         method: "PUT",
         headers: {
           "Content-Type": "application/json",
@@ -230,7 +232,7 @@ const UserDashboard = ({ product }) => {
       }
 
       const response = await fetch(
-        "http://localhost:5000/api/users/change-password",
+       `${API_URL}/api/users/change-password`,
         {
           method: "PUT",
           headers: {
@@ -330,7 +332,7 @@ const UserDashboard = ({ product }) => {
         return false;
       }
 
-      const response = await fetch("http://localhost:5000//api/users/address", {
+      const response = await fetch(`${API_URL}/api/users/address`, {
         method: "PUT",
         headers: {
           "Content-Type": "application/json",
