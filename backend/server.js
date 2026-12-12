@@ -12,11 +12,24 @@ const adminRoutes = require('./routes/adminRoutes');
 const app = express();
 
 // 1. CORS Middleware
+const allowedOrigins = [
+    "http://localhost:5173",
+    "https://thread-form-frontend.netlify.app"
+];
+
 app.use(cors({
-   origin: ["http://localhost:5173","https://thread-form-frontend.netlify.app"],
-    methods: ['GET', 'POST', 'PUT', 'DELETE', 'OPTIONS'],
+    origin: function (origin, callback) {
+        if (!origin || allowedOrigins.includes(origin)) {
+            callback(null, true);
+        } else {
+            callback(new Error("Not allowed by CORS"));
+        }
+    },
+    methods: ["GET", "POST", "PUT", "DELETE", "OPTIONS"],
     credentials: true
 }));
+
+app.options(/.*/, cors());
 
 // 2. JSON Middleware
 app.use(express.json());
