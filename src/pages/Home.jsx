@@ -76,7 +76,7 @@ const Home = () => {
         </div>
         <div className="category-grid">
           <div className="category-card">
-            <img src="/public/images/men.jpg" alt="" />
+            <img src="/images/men.jpg" alt="" />
             <div className="gategory-content">
               <h3>Men</h3>
               <button>Shop Now</button>
@@ -84,7 +84,7 @@ const Home = () => {
           </div>
 
           <div className="category-card">
-            <img src="/public/images/women.jpg" alt="" />
+            <img src="/images/women.jpg" alt="" />
             <div className="gategory-content">
               <h3>Women</h3>
               <button>Shop Now</button>
@@ -92,7 +92,7 @@ const Home = () => {
           </div>
 
           <div className="category-card">
-            <img src="/public/images/footwear1.jpg" alt="" />
+            <img src="/images/footwear1.jpg" alt="" />
             <div className="gategory-content">
               <h3>Footwear</h3>
               <button>Shop Now</button>
@@ -100,7 +100,7 @@ const Home = () => {
           </div>
 
           <div className="category-card">
-            <img src="/public/images/acc.jpg" alt="" />
+            <img src="/images/acc.jpg" alt="" />
             <div className="gategory-content">
               <h3>Accessories</h3>
               <button>Shop Now</button>
@@ -167,8 +167,7 @@ const Home = () => {
       {/* offer banner */}
       <section className="offer-banner" data-aos="fade-right">
         <img
-          src="https://marketplace.canva.com/EAFYElY5EE4/1/0/800w/canva-brown-and-white-modern-fashion-banner-landscape-2uXtgbkdkec.jpg"
-          alt="Special Offer"
+          src="/images/Serene Sage Ethnic Fashion Portrait.png"
         />
 
         <div className="offer-content">
