@@ -13,7 +13,7 @@ const app = express();
 
 // 1. CORS Middleware
 app.use(cors({
-    origin: ['http://localhost:5000','http://localhost:5173'],
+   origin: ["http://localhost:5173","https://thread-form-frontend.netlify.app"],
     methods: ['GET', 'POST', 'PUT', 'DELETE', 'OPTIONS'],
     credentials: true
 }));
