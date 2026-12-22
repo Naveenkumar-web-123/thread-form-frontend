@@ -7,6 +7,7 @@ import {
 } from "react-router-dom";
 
 import Navbar from "./components/Navbar";
+import Footer from "./components/Footer";
 import Home from "./pages/Home";
 import Shop from "./pages/Shop";
 import About from "./pages/About";
@@ -123,6 +124,8 @@ const AppContent = () => {
           <Route path="edit-product/:id" element={<EditProduct />} />
         </Route>
       </Routes>
+            {!location.pathname.startsWith("/admin") &&
+        location.pathname !== "/account" && <Footer />}
     </>
   );
 };
