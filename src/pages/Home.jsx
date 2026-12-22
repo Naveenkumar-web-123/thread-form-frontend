@@ -117,9 +117,7 @@ const Home = () => {
           <span>Fresh style, made every occasion</span>
         </div>
 
-        {loading ? (
-           <strong className="loading-1"><Loading/></strong>
-        ) : error ? (
+        {error ? (
           <p>{error}</p>
         ) : (
           <div className="arrivals-grid" data-aos="fade-up">
